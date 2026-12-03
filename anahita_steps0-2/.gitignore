@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+outputs/
+notebooks/outputs/
+__pycache__/
+.ipynb_checkpoints/
