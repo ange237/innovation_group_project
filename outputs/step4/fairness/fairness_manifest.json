@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-12-05T17:54:52.042269+00:00",
+  "method": "model",
+  "best_model": "Boosted trees",
+  "aggregation": "mean",
+  "offices": [
+    "CN",
+    "US",
+    "JP",
+    "KR",
+    "DE",
+    "EP",
+    "WO"
+  ],
+  "official_rule": "year_and_office",
+  "alternative_rule": "year",
+  "spearman_official_vs_alternative": 0.917,
+  "test_average_precision_alternative": {
+    "Boosted trees (alternative rule)": 0.2892,
+    "Baseline: originality alone": 0.2278,
+    "Baseline: countries at first publication": 0.2055,
+    "Random ranking": 0.1765
+  },
+  "firms_changing_group": {
+    "NISSAN MOTOR": {
+      "group_official": "Leader",
+      "group_alternative": "Challenger"
+    },
+    "PANASONIC": {
+      "group_official": "Leader",
+      "group_alternative": "Challenger"
+    },
+    "BOZHON PRECISION INDUSTRY TECHNOLOGY": {
+      "group_official": "Niche player",
+      "group_alternative": "Visionary"
+    },
+    "NIO": {
+      "group_official": "Challenger",
+      "group_alternative": "Leader"
+    }
+  },
+  "main_run": "2026-12-05T17:54:46.717151+00:00"
+}

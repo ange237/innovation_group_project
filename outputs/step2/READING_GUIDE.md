@@ -1,8 +1,7 @@
 # Step 2: competition and screening
 
 Read the core outputs listed in step2_run_manifest.json; unlisted old files must
-not be mixed with the revised results. Step 1 code and queries are unchanged.
-Step 0 now uses the supplied team project's legal-form cleaning; regenerate all applicant results.
+not be mixed with the revised results. Applicant names come from Step 0 (src/harmonise.py).
 
 1. q1_concentration_annual: the primary view is fractional CR4 and HHI (0-1).
 Each named family contributes one total credit; full counting is a sensitivity
@@ -33,22 +32,26 @@ not used as growth. q3_specialization_rta uses the same recent window as screeni
 RTA >1 means relative technical focus, not quality. Coverage and support flags are
 included; the heatmap leaves unsupported applicant portfolios blank.
 
-5. q4_player_screening selects recorded COMPANY names with >=10 recent families,
->=2 active recent years and activity in the last three complete years (defaults).
-It includes the 15 largest recent fractional portfolios as benchmarks and other
-up to 15 other eligible firms with the largest sector-share gains and supported
-RTA >=1 in a growing subfield. The union contains at most 30 names by default.
+5. q4_player_screening lists the firms scored in Steps 3-4, chosen by two rules fixed
+before any score (config/sector.yaml, step2); no firm is added by hand. Eligible:
+recorded COMPANY names with >=10 recent families, >=2 active recent years and
+activity in the last three complete years. Present weight: the 15 eligible firms
+with the most families in the Step 3 window (2012-2019, at least 10; tutorial 40,
+3.2). Emerging: the 15 eligible firms with the largest sector-share gains and
+supported RTA >=1 in a growing subfield. The client takes no place on either list
+and is added as the benchmark. screening_reason says why each firm is there;
+q4_screening_sensitivity shows who would be scored with lists of 10 or 20.
 These are transparent screening rules, not a present/future score or a purchase
-recommendation. Every identity requires review; related companies remain distinct
-under the supplied Step 0 group rules. Mixed metadata remains explicitly flagged.
-Countries are modal known family-country records from the integrated Step 0.
-They are not verified legal domicile. Never interpret first observation as founding.
+recommendation. Every identity requires review; related companies stay distinct
+unless src/harmonise.py merges them. Unknown/mixed types stay in the full actor table.
+Countries are not supplied by the applicant handoff and are explicitly unavailable;
+never interpret a first observation as a verified start-up or infer nationality.
 
-PEST: pest_global/pest_matrix.csv uses selected international IEA and consumer evidence,
-with deterministic extraction from hash-checked local PDFs and HTML.
-No online download or unverified source search is performed.
-The social block separates international survey questions and populations.
-Political context includes eight selected cases across major macroareas;
+PEST: pest/pest_matrix.csv uses the supplied local IEA workbook for numerical
+observations and a hash-checked official EU policy snapshot when available.
+No PDF extraction, online download or unverified source search is performed.
+The social block includes verified population survey series as well as IEA proxies.
+Political context includes reported public commitments and an EU regulation case;
 coverage is not a comprehensive account of policies in every jurisdiction.
 Current macro context does not causally explain historical patent counts.
 
@@ -58,38 +61,3 @@ Additional PV/wind comparison is opt-in with run_additional_field_comparison: tr
 The exploratory appendix is opt-in with run_exploratory_appendix: true; SDG also
 requires run_sdg_analysis: true. Family name co-occurrence is not a partner network
 and is deliberately not exported as evidence of collaboration by the main run.
-
-## Integrated context from the supplied team project
-
-Step 0 uses its legal-form cleaning, country/type profiles, PSN-ID mapping and
-optional pairwise gold-standard evaluation. Existing group/JV rules are retained.
-Unicode names are preserved. Review name_normalisation_audit.csv before reporting.
-Cleaning can change applicant counts and credits; original Step 1 sector
-queries, figures and counting code are unchanged.
-
-concentration_overall.csv adds cumulative CR8, CV, Gini, Lotka and equivalent
-applicants. concentration_windows.csv adds both counting methods in complete
-non-overlapping triennial windows. Their time scopes differ from the primary
-annual fractional series. Lotka OLS is descriptive and no market HHI cutoffs apply.
-
-applicant_history.csv reports the first observed PI family year across all fields
-for mapped PSN IDs. The query begins in 1800 and excludes placeholder years;
-this is not verified first-ever patenting or founding. Coverage is explicit.
-patenting_entry_annual.csv counts first-observed patenting only for active names
-with complete mapped-ID history. Sector entry is left-censored in the first year.
-The last-observation rate is supplementary, distinct from three-year inactivity;
-neither establishes company closure. Incomplete years are excluded from top lists.
-
-all_applicants_complete_years.csv and top_applicants_complete_years.csv describe
-size, type, country and history. They do not replace the reviewed screening rules.
-Country is the modal known family-country record, not verified legal domicile.
-The mixed-type identity flags remain visible in the main screening outputs.
-
-subfield_growth_grouped.csv provides the supplied two-digit aggregation and
-retains a relative-sector growth check. Detailed subgroup growth and RTA remain
-primary, so cooling /302 is not silently replaced by general station design /30.
-The /63 label refers to network capacity, not vehicle parameters.
-
-The empirical PEST inputs, processing and four-pillar outputs remain integrated.
-Step 3 is not included in this package. All patent outputs must be regenerated
-after the changed Step 0 normalization; no old company results are bundled.

@@ -48,7 +48,3 @@ TOP_APPLICANTS = _cfg["applicants"]["top_n"]
 LAST_COMPLETE_YEAR = YEAR_MAX - max(TRUNCATED_YEARS[FAMILY_TIME_COLUMN], TRUNCATED_YEARS[APPLN_TIME_COLUMN])
 LEVELS = ("family", "application")
 UNIT_LABEL = {"family": "families", "application": "applications"}
-
-# Step 0 additions from the supplied team project.
-LEGAL_FORM_CLEANING = bool(_cfg["applicants"].get("legal_form_cleaning", True))
-GOLD_STANDARD_FILE = ROOT / _cfg["applicants"].get("gold_standard_file", "config/PATSTAT_500_label_datav4.csv")

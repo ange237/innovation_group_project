@@ -1,0 +1,1262 @@
+region_country,category,parameter,mode,powertrain,year,unit,value,Aggregate group
+World,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,120.0,_World
+World,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,52.0,_World
+World,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,3300.0,_World
+World,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,430.0,_World
+World,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,170.0,_World
+World,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,6600000.0,_World
+World,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,14000000.0,_World
+World,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,4600000.0,_World
+World,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,27000000.0,_World
+World,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,200000.0,_World
+World,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,11000.0,_World
+World,Projection-CPS,EV sales,Buses,PHEV,2035,Vehicles,4200.0,_World
+World,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,42000000.0,_World
+World,Projection-CPS,EV sales,Cars,FCEV,2035,Vehicles,12000.0,_World
+World,Projection-CPS,EV sales,Cars,PHEV,2035,Vehicles,7000000.0,_World
+World,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,1100000.0,_World
+World,Projection-CPS,EV sales,Trucks,FCEV,2035,Vehicles,66000.0,_World
+World,Projection-CPS,EV sales,Trucks,PHEV,2035,Vehicles,23000.0,_World
+World,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,3100000.0,_World
+World,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,20000.0,_World
+World,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,77000.0,_World
+World,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,210000000.0,_World
+World,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,2400000.0,_World
+World,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,96000.0,_World
+World,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,54000.0,_World
+World,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,340000000.0,_World
+World,Projection-CPS,EV stock,Cars,FCEV,2035,Vehicles,190000.0,_World
+World,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,110000000.0,_World
+World,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,9300000.0,_World
+World,Projection-CPS,EV stock,Trucks,FCEV,2035,Vehicles,340000.0,_World
+World,Projection-CPS,EV stock,Trucks,PHEV,2035,Vehicles,230000.0,_World
+World,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,20000000.0,_World
+World,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,110000.0,_World
+World,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,1200000.0,_World
+World,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,49000.0,_World
+World,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,65000.0,_World
+World,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,880000.0,_World
+World,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,440000.0,_World
+World,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,130000.0,_World
+World,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,21000.0,_World
+World,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,18000.0,_World
+World,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,390000.0,_World
+World,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,56000.0,_World
+World,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,44000.0,_World
+World,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.36,_World
+World,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.3,_World
+World,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,6.7,_World
+World,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.94,_World
+World,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.75,_World
+World,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,210.0,_World
+World,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,120.0,_World
+World,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,3700.0,_World
+World,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,500.0,_World
+World,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,210.0,_World
+World,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,6900000.0,_World
+World,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,15000000.0,_World
+World,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,4700000.0,_World
+World,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,47000000.0,_World
+World,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,460000.0,_World
+World,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,20000.0,_World
+World,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,4500.0,_World
+World,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,46000000.0,_World
+World,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,13000.0,_World
+World,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,8900000.0,_World
+World,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,1300000.0,_World
+World,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,76000.0,_World
+World,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,46000.0,_World
+World,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,3600000.0,_World
+World,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,30000.0,_World
+World,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,170000.0,_World
+World,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,300000000.0,_World
+World,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,3500000.0,_World
+World,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,150000.0,_World
+World,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,64000.0,_World
+World,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,360000000.0,_World
+World,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,190000.0,_World
+World,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,110000000.0,_World
+World,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,10000000.0,_World
+World,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,380000.0,_World
+World,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,320000.0,_World
+World,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,21000000.0,_World
+World,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,150000.0,_World
+World,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,1300000.0,_World
+World,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,79000.0,_World
+World,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,100000.0,_World
+World,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,940000.0,_World
+World,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,480000.0,_World
+World,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,130000.0,_World
+World,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,33000.0,_World
+World,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,26000.0,_World
+World,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,420000.0,_World
+World,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,62000.0,_World
+World,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,46000.0,_World
+World,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.56,_World
+World,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.45,_World
+World,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,7.1,_World
+World,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,1.0,_World
+World,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.8,_World
+China,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,74.0,Projection_country
+China,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,30.0,Projection_country
+China,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,1600.0,Projection_country
+China,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,340.0,Projection_country
+China,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,49.0,Projection_country
+China,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,5400000.0,Projection_country
+China,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,9000000.0,Projection_country
+China,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,3700000.0,Projection_country
+China,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,16000000.0,Projection_country
+China,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,120000.0,Projection_country
+China,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,4500.0,Projection_country
+China,Projection-CPS,EV sales,Buses,PHEV,2035,Vehicles,1900.0,Projection_country
+China,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,20000000.0,Projection_country
+China,Projection-CPS,EV sales,Cars,PHEV,2035,Vehicles,5600000.0,Projection_country
+China,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,900000.0,Projection_country
+China,Projection-CPS,EV sales,Trucks,FCEV,2035,Vehicles,54000.0,Projection_country
+China,Projection-CPS,EV sales,Trucks,PHEV,2035,Vehicles,18000.0,Projection_country
+China,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,910000.0,Projection_country
+China,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,2300.0,Projection_country
+China,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,48000.0,Projection_country
+China,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,120000000.0,Projection_country
+China,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,1600000.0,Projection_country
+China,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,41000.0,Projection_country
+China,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,34000.0,Projection_country
+China,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,180000000.0,Projection_country
+China,Projection-CPS,EV stock,Cars,FCEV,2035,Vehicles,750.0,Projection_country
+China,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,75000000.0,Projection_country
+China,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,7900000.0,Projection_country
+China,Projection-CPS,EV stock,Trucks,FCEV,2035,Vehicles,300000.0,Projection_country
+China,Projection-CPS,EV stock,Trucks,PHEV,2035,Vehicles,210000.0,Projection_country
+China,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,6100000.0,Projection_country
+China,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,10000.0,Projection_country
+China,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,320000.0,Projection_country
+China,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,23000.0,Projection_country
+China,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,36000.0,Projection_country
+China,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,380000.0,Projection_country
+China,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,330000.0,Projection_country
+China,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,14000.0,Projection_country
+China,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,11000.0,Projection_country
+China,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,11000.0,Projection_country
+China,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,210000.0,Projection_country
+China,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,36000.0,Projection_country
+China,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,7200.0,Projection_country
+China,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.19,Projection_country
+China,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.18,Projection_country
+China,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,3.5,Projection_country
+China,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.6,Projection_country
+China,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.12,Projection_country
+China,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,74.0,Projection_country
+China,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,30.0,Projection_country
+China,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,1600.0,Projection_country
+China,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,340.0,Projection_country
+China,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,49.0,Projection_country
+China,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,5400000.0,Projection_country
+China,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,9000000.0,Projection_country
+China,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,3700000.0,Projection_country
+China,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,16000000.0,Projection_country
+China,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,120000.0,Projection_country
+China,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,4500.0,Projection_country
+China,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,1900.0,Projection_country
+China,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,20000000.0,Projection_country
+China,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,5600000.0,Projection_country
+China,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,920000.0,Projection_country
+China,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,56000.0,Projection_country
+China,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,18000.0,Projection_country
+China,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,910000.0,Projection_country
+China,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,2300.0,Projection_country
+China,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,48000.0,Projection_country
+China,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,120000000.0,Projection_country
+China,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,1600000.0,Projection_country
+China,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,41000.0,Projection_country
+China,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,34000.0,Projection_country
+China,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,180000000.0,Projection_country
+China,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,750.0,Projection_country
+China,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,75000000.0,Projection_country
+China,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,7900000.0,Projection_country
+China,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,300000.0,Projection_country
+China,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,210000.0,Projection_country
+China,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,6100000.0,Projection_country
+China,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,10000.0,Projection_country
+China,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,320000.0,Projection_country
+China,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,23000.0,Projection_country
+China,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,36000.0,Projection_country
+China,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,370000.0,Projection_country
+China,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,340000.0,Projection_country
+China,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,14000.0,Projection_country
+China,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,11000.0,Projection_country
+China,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,11000.0,Projection_country
+China,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,200000.0,Projection_country
+China,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,37000.0,Projection_country
+China,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,7200.0,Projection_country
+China,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.19,Projection_country
+China,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.18,Projection_country
+China,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,3.4,Projection_country
+China,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.61,Projection_country
+China,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.12,Projection_country
+Europe,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,1.0,Projection_region
+Europe,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,11.0,Projection_region
+Europe,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,1100.0,Projection_region
+Europe,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,86.0,Projection_region
+Europe,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,90.0,Projection_region
+Europe,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,640000.0,Projection_region
+Europe,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,3200000.0,Projection_region
+Europe,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,530000.0,Projection_region
+Europe,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,220000.0,Projection_region
+Europe,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,37000.0,Projection_region
+Europe,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,1300.0,Projection_region
+Europe,Projection-CPS,EV sales,Buses,PHEV,2035,Vehicles,240.0,Projection_region
+Europe,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,15000000.0,Projection_region
+Europe,Projection-CPS,EV sales,Cars,FCEV,2035,Vehicles,380.0,Projection_region
+Europe,Projection-CPS,EV sales,Cars,PHEV,2035,Vehicles,100000.0,Projection_region
+Europe,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,190000.0,Projection_region
+Europe,Projection-CPS,EV sales,Trucks,FCEV,2035,Vehicles,11000.0,Projection_region
+Europe,Projection-CPS,EV sales,Trucks,PHEV,2035,Vehicles,4800.0,Projection_region
+Europe,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,1700000.0,Projection_region
+Europe,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,12000.0,Projection_region
+Europe,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,1300.0,Projection_region
+Europe,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,3600000.0,Projection_region
+Europe,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,360000.0,Projection_region
+Europe,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,10000.0,Projection_region
+Europe,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,3000.0,Projection_region
+Europe,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,100000000.0,Projection_region
+Europe,Projection-CPS,EV stock,Cars,FCEV,2035,Vehicles,6500.0,Projection_region
+Europe,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,19000000.0,Projection_region
+Europe,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,1100000.0,Projection_region
+Europe,Projection-CPS,EV stock,Trucks,FCEV,2035,Vehicles,36000.0,Projection_region
+Europe,Projection-CPS,EV stock,Trucks,PHEV,2035,Vehicles,20000.0,Projection_region
+Europe,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,10000000.0,Projection_region
+Europe,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,50000.0,Projection_region
+Europe,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,600000.0,Projection_region
+Europe,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,750.0,Projection_region
+Europe,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,16000.0,Projection_region
+Europe,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,310000.0,Projection_region
+Europe,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,100000.0,Projection_region
+Europe,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,98000.0,Projection_region
+Europe,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,320.0,Projection_region
+Europe,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,4000.0,Projection_region
+Europe,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,97000.0,Projection_region
+Europe,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,18000.0,Projection_region
+Europe,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,26000.0,Projection_region
+Europe,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.0055,Projection_region
+Europe,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.07,Projection_region
+Europe,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,1.7,Projection_region
+Europe,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.31,Projection_region
+Europe,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.46,Projection_region
+Europe,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,4.5,Projection_region
+Europe,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,17.0,Projection_region
+Europe,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,1100.0,Projection_region
+Europe,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,88.0,Projection_region
+Europe,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,84.0,Projection_region
+Europe,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,590000.0,Projection_region
+Europe,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,2900000.0,Projection_region
+Europe,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,500000.0,Projection_region
+Europe,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,990000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,56000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,1400.0,Projection_region
+Europe,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,340.0,Projection_region
+Europe,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,14000000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,380.0,Projection_region
+Europe,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,590000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,190000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,11000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,7600.0,Projection_region
+Europe,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,1600000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,11000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,63000.0,Projection_region
+Europe,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,7100000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,430000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,10000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,3400.0,Projection_region
+Europe,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,93000000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,6300.0,Projection_region
+Europe,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,18000000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,1100000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,37000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,29000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,8700000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,43000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,560000.0,Projection_region
+Europe,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,1600.0,Projection_region
+Europe,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,19000.0,Projection_region
+Europe,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,290000.0,Projection_region
+Europe,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,100000.0,Projection_region
+Europe,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,81000.0,Projection_region
+Europe,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,670.0,Projection_region
+Europe,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,4800.0,Projection_region
+Europe,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,91000.0,Projection_region
+Europe,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,19000.0,Projection_region
+Europe,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,22000.0,Projection_region
+Europe,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.012,Projection_region
+Europe,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.082,Projection_region
+Europe,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,1.6,Projection_region
+Europe,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.32,Projection_region
+Europe,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.37,Projection_region
+India,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,22.0,Projection_country
+India,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,3.1,Projection_country
+India,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,28.0,Projection_country
+India,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,0.08,Projection_country
+India,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,0.71,Projection_country
+India,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,170000.0,Projection_country
+India,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,300000.0,Projection_country
+India,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,45000.0,Projection_country
+India,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,4900000.0,Projection_country
+India,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,12000.0,Projection_country
+India,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,220.0,Projection_country
+India,Projection-CPS,EV sales,Buses,PHEV,2035,Vehicles,13.0,Projection_country
+India,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,430000.0,Projection_country
+India,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,260.0,Projection_country
+India,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,14000.0,Projection_country
+India,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,13.0,Projection_country
+India,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,720.0,Projection_country
+India,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,44000000.0,Projection_country
+India,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,140000.0,Projection_country
+India,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,2400.0,Projection_country
+India,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,130.0,Projection_country
+India,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,3500000.0,Projection_country
+India,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,580.0,Projection_country
+India,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,3400.0,Projection_country
+India,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,140000.0,Projection_country
+India,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,110.0,Projection_country
+India,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,6200.0,Projection_country
+India,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,13000.0,Projection_country
+India,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,4100.0,Projection_country
+India,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,6900.0,Projection_country
+India,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,130.0,Projection_country
+India,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,790.0,Projection_country
+India,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,4300.0,Projection_country
+India,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,830.0,Projection_country
+India,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,3000.0,Projection_country
+India,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,25.0,Projection_country
+India,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,280.0,Projection_country
+India,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.075,Projection_country
+India,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.015,Projection_country
+India,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.053,Projection_country
+India,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.00043,Projection_country
+India,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.0049,Projection_country
+India,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,65.0,Projection_country
+India,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,20.0,Projection_country
+India,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,140.0,Projection_country
+India,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,4.7,Projection_country
+India,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,6.3,Projection_country
+India,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,370000.0,Projection_country
+India,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,690000.0,Projection_country
+India,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,120000.0,Projection_country
+India,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,14000000.0,Projection_country
+India,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,78000.0,Projection_country
+India,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,1500.0,Projection_country
+India,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,44.0,Projection_country
+India,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,2100000.0,Projection_country
+India,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,13000.0,Projection_country
+India,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,220.0,Projection_country
+India,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,220.0,Projection_country
+India,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,120000.0,Projection_country
+India,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,310.0,Projection_country
+India,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,6400.0,Projection_country
+India,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,90000000.0,Projection_country
+India,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,450000.0,Projection_country
+India,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,8100.0,Projection_country
+India,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,270.0,Projection_country
+India,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,11000000.0,Projection_country
+India,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,480.0,Projection_country
+India,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,61000.0,Projection_country
+India,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,440.0,Projection_country
+India,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,440.0,Projection_country
+India,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,540000.0,Projection_country
+India,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,1000.0,Projection_country
+India,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,27000.0,Projection_country
+India,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,28000.0,Projection_country
+India,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,15000.0,Projection_country
+India,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,23000.0,Projection_country
+India,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,3100.0,Projection_country
+India,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,3500.0,Projection_country
+India,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,9500.0,Projection_country
+India,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,2700.0,Projection_country
+India,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,9400.0,Projection_country
+India,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,610.0,Projection_country
+India,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,1300.0,Projection_country
+India,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.17,Projection_country
+India,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.047,Projection_country
+India,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.16,Projection_country
+India,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.011,Projection_country
+India,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.022,Projection_country
+Latin America,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,0.86,Projection_region
+Latin America,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,1.7,Projection_region
+Latin America,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,36.0,Projection_region
+Latin America,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,0.36,Projection_region
+Latin America,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,0.69,Projection_region
+Latin America,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,34000.0,Projection_region
+Latin America,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,170000.0,Projection_region
+Latin America,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,15000.0,Projection_region
+Latin America,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,190000.0,Projection_region
+Latin America,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,6000.0,Projection_region
+Latin America,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,50.0,Projection_region
+Latin America,Projection-CPS,EV sales,Buses,PHEV,2035,Vehicles,310.0,Projection_region
+Latin America,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,380000.0,Projection_region
+Latin America,Projection-CPS,EV sales,Cars,PHEV,2035,Vehicles,330000.0,Projection_region
+Latin America,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,1200.0,Projection_region
+Latin America,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,13000.0,Projection_region
+Latin America,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,18.0,Projection_region
+Latin America,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,690.0,Projection_region
+Latin America,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,1800000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,72000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,630.0,Projection_region
+Latin America,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,3100.0,Projection_region
+Latin America,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,3700000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Cars,FCEV,2035,Vehicles,3.9,Projection_region
+Latin America,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,3200000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,16000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,140000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,180.0,Projection_region
+Latin America,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,8100.0,Projection_region
+Latin America,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,580.0,Projection_region
+Latin America,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,2400.0,Projection_region
+Latin America,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,21000.0,Projection_region
+Latin America,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,650.0,Projection_region
+Latin America,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,1000.0,Projection_region
+Latin America,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,220.0,Projection_region
+Latin America,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,630.0,Projection_region
+Latin America,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,7800.0,Projection_region
+Latin America,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,130.0,Projection_region
+Latin America,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,410.0,Projection_region
+Latin America,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.0038,Projection_region
+Latin America,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.011,Projection_region
+Latin America,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.13,Projection_region
+Latin America,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.0022,Projection_region
+Latin America,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.007,Projection_region
+Latin America,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,9.4,Projection_region
+Latin America,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,9.4,Projection_region
+Latin America,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,110.0,Projection_region
+Latin America,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,1.3,Projection_region
+Latin America,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,6.6,Projection_region
+Latin America,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,60000.0,Projection_region
+Latin America,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,320000.0,Projection_region
+Latin America,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,31000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,2100000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,34000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,380.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,640.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,1300000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,690000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,4200.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,140.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,350.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,110000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,450.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,6100.0,Projection_region
+Latin America,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,9200000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,220000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,2100.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,5100.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,8300000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,3.9,Projection_region
+Latin America,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,4900000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,31000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,320.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,670.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,540000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,1600.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,29000.0,Projection_region
+Latin America,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,3600.0,Projection_region
+Latin America,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,8400.0,Projection_region
+Latin America,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,42000.0,Projection_region
+Latin America,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,1400.0,Projection_region
+Latin America,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,4200.0,Projection_region
+Latin America,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,1400.0,Projection_region
+Latin America,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,2200.0,Projection_region
+Latin America,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,15000.0,Projection_region
+Latin America,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,280.0,Projection_region
+Latin America,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,1700.0,Projection_region
+Latin America,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.024,Projection_region
+Latin America,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.037,Projection_region
+Latin America,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.26,Projection_region
+Latin America,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.0048,Projection_region
+Latin America,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.029,Projection_region
+Japan,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,0.17,Projection_country
+Japan,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,0.16,Projection_country
+Japan,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,27.0,Projection_country
+Japan,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,0.029,Projection_country
+Japan,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,0.19,Projection_country
+Japan,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,13000.0,Projection_country
+Japan,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,49000.0,Projection_country
+Japan,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,10000.0,Projection_country
+Japan,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,38000.0,Projection_country
+Japan,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,530.0,Projection_country
+Japan,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,33.0,Projection_country
+Japan,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,280000.0,Projection_country
+Japan,Projection-CPS,EV sales,Cars,FCEV,2035,Vehicles,690.0,Projection_country
+Japan,Projection-CPS,EV sales,Cars,PHEV,2035,Vehicles,180000.0,Projection_country
+Japan,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,100.0,Projection_country
+Japan,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,3800.0,Projection_country
+Japan,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,1400.0,Projection_country
+Japan,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,1000.0,Projection_country
+Japan,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,610000.0,Projection_country
+Japan,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,6300.0,Projection_country
+Japan,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,460.0,Projection_country
+Japan,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,8.0,Projection_country
+Japan,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,2400000.0,Projection_country
+Japan,Projection-CPS,EV stock,Cars,FCEV,2035,Vehicles,10000.0,Projection_country
+Japan,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,1600000.0,Projection_country
+Japan,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,1500.0,Projection_country
+Japan,Projection-CPS,EV stock,Trucks,FCEV,2035,Vehicles,4.3,Projection_country
+Japan,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,59000.0,Projection_country
+Japan,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,14000.0,Projection_country
+Japan,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,11000.0,Projection_country
+Japan,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,160.0,Projection_country
+Japan,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,110.0,Projection_country
+Japan,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,5500.0,Projection_country
+Japan,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,38.0,Projection_country
+Japan,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,300.0,Projection_country
+Japan,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,80.0,Projection_country
+Japan,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,33.0,Projection_country
+Japan,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,1800.0,Projection_country
+Japan,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,8.3,Projection_country
+Japan,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,110.0,Projection_country
+Japan,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.0014,Projection_country
+Japan,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.00057,Projection_country
+Japan,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.032,Projection_country
+Japan,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.00014,Projection_country
+Japan,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.002,Projection_country
+Japan,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,0.74,Projection_country
+Japan,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,0.96,Projection_country
+Japan,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,43.0,Projection_country
+Japan,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,5.1,Projection_country
+Japan,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,3.3,Projection_country
+Japan,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,16000.0,Projection_country
+Japan,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,61000.0,Projection_country
+Japan,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,13000.0,Projection_country
+Japan,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,170000.0,Projection_country
+Japan,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,3200.0,Projection_country
+Japan,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,330.0,Projection_country
+Japan,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,7.9,Projection_country
+Japan,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,450000.0,Projection_country
+Japan,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,2200.0,Projection_country
+Japan,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,240000.0,Projection_country
+Japan,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,15000.0,Projection_country
+Japan,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,520.0,Projection_country
+Japan,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,3400.0,Projection_country
+Japan,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,73000.0,Projection_country
+Japan,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,6100.0,Projection_country
+Japan,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,3800.0,Projection_country
+Japan,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,1300000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,18000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,2000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,34.0,Projection_country
+Japan,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,3000000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,13000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,1800000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,74000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,2200.0,Projection_country
+Japan,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,14000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,400000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,34000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,23000.0,Projection_country
+Japan,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,400.0,Projection_country
+Japan,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,320.0,Projection_country
+Japan,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,6700.0,Projection_country
+Japan,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,3300.0,Projection_country
+Japan,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,2300.0,Projection_country
+Japan,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,190.0,Projection_country
+Japan,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,100.0,Projection_country
+Japan,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,2200.0,Projection_country
+Japan,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,730.0,Projection_country
+Japan,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,870.0,Projection_country
+Japan,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.0033,Projection_country
+Japan,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.0018,Projection_country
+Japan,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.038,Projection_country
+Japan,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.013,Projection_country
+Japan,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.015,Projection_country
+Korea,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,0.036,Projection_country
+Korea,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,1.5,Projection_country
+Korea,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,65.0,Projection_country
+Korea,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,0.0065,Projection_country
+Korea,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,3.9,Projection_country
+Korea,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,79000.0,Projection_country
+Korea,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,750000.0,Projection_country
+Korea,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,62000.0,Projection_country
+Korea,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,8000.0,Projection_country
+Korea,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,5000.0,Projection_country
+Korea,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,4000.0,Projection_country
+Korea,Projection-CPS,EV sales,Buses,PHEV,2035,Vehicles,11.0,Projection_country
+Korea,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,710000.0,Projection_country
+Korea,Projection-CPS,EV sales,Cars,FCEV,2035,Vehicles,11000.0,Projection_country
+Korea,Projection-CPS,EV sales,Cars,PHEV,2035,Vehicles,30000.0,Projection_country
+Korea,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,19.0,Projection_country
+Korea,Projection-CPS,EV sales,Trucks,FCEV,2035,Vehicles,19.0,Projection_country
+Korea,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,38000.0,Projection_country
+Korea,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,2400.0,Projection_country
+Korea,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,2000.0,Projection_country
+Korea,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,200000.0,Projection_country
+Korea,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,50000.0,Projection_country
+Korea,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,38000.0,Projection_country
+Korea,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,100.0,Projection_country
+Korea,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,7700000.0,Projection_country
+Korea,Projection-CPS,EV stock,Cars,FCEV,2035,Vehicles,150000.0,Projection_country
+Korea,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,400000.0,Projection_country
+Korea,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,200.0,Projection_country
+Korea,Projection-CPS,EV stock,Trucks,FCEV,2035,Vehicles,210.0,Projection_country
+Korea,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,540000.0,Projection_country
+Korea,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,25000.0,Projection_country
+Korea,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,21000.0,Projection_country
+Korea,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,67.0,Projection_country
+Korea,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,2500.0,Projection_country
+Korea,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,25000.0,Projection_country
+Korea,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,11.0,Projection_country
+Korea,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,2500.0,Projection_country
+Korea,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,33.0,Projection_country
+Korea,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,520.0,Projection_country
+Korea,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,11000.0,Projection_country
+Korea,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,2.3,Projection_country
+Korea,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,1700.0,Projection_country
+Korea,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.00056,Projection_country
+Korea,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.009,Projection_country
+Korea,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.18,Projection_country
+Korea,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,4e-05,Projection_country
+Korea,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.029,Projection_country
+Korea,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,0.19,Projection_country
+Korea,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,9.4,Projection_country
+Korea,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,77.0,Projection_country
+Korea,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,1.2,Projection_country
+Korea,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,10.0,Projection_country
+Korea,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,85000.0,Projection_country
+Korea,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,810000.0,Projection_country
+Korea,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,68000.0,Projection_country
+Korea,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,43000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,31000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,8200.0,Projection_country
+Korea,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,110.0,Projection_country
+Korea,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,850000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Cars,FCEV,2035,Vehicles,11000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,37000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,3400.0,Projection_country
+Korea,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,68.0,Projection_country
+Korea,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,810.0,Projection_country
+Korea,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,100000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,6700.0,Projection_country
+Korea,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,5200.0,Projection_country
+Korea,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,420000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,170000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,64000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,470.0,Projection_country
+Korea,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,8100000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,160000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,430000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,17000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,380.0,Projection_country
+Korea,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,3500.0,Projection_country
+Korea,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,830000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,44000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,36000.0,Projection_country
+Korea,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,180.0,Projection_country
+Korea,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,7400.0,Projection_country
+Korea,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,26000.0,Projection_country
+Korea,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,970.0,Projection_country
+Korea,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,4300.0,Projection_country
+Korea,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,82.0,Projection_country
+Korea,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,1500.0,Projection_country
+Korea,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,11000.0,Projection_country
+Korea,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,210.0,Projection_country
+Korea,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,2800.0,Projection_country
+Korea,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.0014,Projection_country
+Korea,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.026,Projection_country
+Korea,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.2,Projection_country
+Korea,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.0036,Projection_country
+Korea,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.049,Projection_country
+Southeast Asia,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,23.0,Projection_region
+Southeast Asia,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,0.98,Projection_region
+Southeast Asia,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,100.0,Projection_region
+Southeast Asia,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,0.12,Projection_region
+Southeast Asia,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,0.44,Projection_region
+Southeast Asia,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,83000.0,Projection_region
+Southeast Asia,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,220000.0,Projection_region
+Southeast Asia,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,64000.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,5100000.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,3900.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,9.5,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Buses,PHEV,2035,Vehicles,56.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,1400000.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Cars,PHEV,2035,Vehicles,300000.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,400.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,8200.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,6.7,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,350.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,30000000.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,29000.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,69.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,410.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,11000000.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Cars,FCEV,2035,Vehicles,3.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,2000000.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,4200.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,85000.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,64.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,3400.0,Projection_region
+Southeast Asia,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,9700.0,Projection_region
+Southeast Asia,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,1100.0,Projection_region
+Southeast Asia,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,30000.0,Projection_region
+Southeast Asia,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,250.0,Projection_region
+Southeast Asia,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,590.0,Projection_region
+Southeast Asia,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,4300.0,Projection_region
+Southeast Asia,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,260.0,Projection_region
+Southeast Asia,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,17000.0,Projection_region
+Southeast Asia,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,47.0,Projection_region
+Southeast Asia,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,320.0,Projection_region
+Southeast Asia,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.074,Projection_region
+Southeast Asia,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.0045,Projection_region
+Southeast Asia,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.29,Projection_region
+Southeast Asia,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.00081,Projection_region
+Southeast Asia,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.0055,Projection_region
+Southeast Asia,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,42.0,Projection_region
+Southeast Asia,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,6.7,Projection_region
+Southeast Asia,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,160.0,Projection_region
+Southeast Asia,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,3.4,Projection_region
+Southeast Asia,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,2.8,Projection_region
+Southeast Asia,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,100000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,280000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,79000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,9300000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,27000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,150.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,13.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,2200000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,570000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,12000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,12.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,1100.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,52000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,110.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,2200.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,47000000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,110000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,510.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,380.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,15000000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,3000000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,60000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,63.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,4000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,270000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,420.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,11000.0,Projection_region
+Southeast Asia,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,16000.0,Projection_region
+Southeast Asia,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,4600.0,Projection_region
+Southeast Asia,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,41000.0,Projection_region
+Southeast Asia,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,3800.0,Projection_region
+Southeast Asia,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,2100.0,Projection_region
+Southeast Asia,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,7100.0,Projection_region
+Southeast Asia,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,1100.0,Projection_region
+Southeast Asia,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,23000.0,Projection_region
+Southeast Asia,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,670.0,Projection_region
+Southeast Asia,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,1100.0,Projection_region
+Southeast Asia,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.12,Projection_region
+Southeast Asia,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.02,Projection_region
+Southeast Asia,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.4,Projection_region
+Southeast Asia,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.011,Projection_region
+Southeast Asia,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.019,Projection_region
+USA,Projection-CPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,0.045,Projection_country
+USA,Projection-CPS,Battery deployment,Buses,EV,2035,GWh,0.96,Projection_country
+USA,Projection-CPS,Battery deployment,Cars,EV,2035,GWh,100.0,Projection_country
+USA,Projection-CPS,Battery deployment,Trucks,EV,2035,GWh,6.2,Projection_country
+USA,Projection-CPS,Battery deployment,Vans,EV,2035,GWh,1.3,Projection_country
+USA,Projection-CPS,EV charging points,EVSE,Publicly available fast,2035,charging points,55000.0,Projection_country
+USA,Projection-CPS,EV charging points,EVSE,Publicly available slow,2035,charging points,280000.0,Projection_country
+USA,Projection-CPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,86000.0,Projection_country
+USA,Projection-CPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,9900.0,Projection_country
+USA,Projection-CPS,EV sales,Buses,BEV,2035,Vehicles,3200.0,Projection_country
+USA,Projection-CPS,EV sales,Buses,FCEV,2035,Vehicles,410.0,Projection_country
+USA,Projection-CPS,EV sales,Buses,PHEV,2035,Vehicles,130.0,Projection_country
+USA,Projection-CPS,EV sales,Cars,BEV,2035,Vehicles,970000.0,Projection_country
+USA,Projection-CPS,EV sales,Cars,PHEV,2035,Vehicles,270000.0,Projection_country
+USA,Projection-CPS,EV sales,Trucks,BEV,2035,Vehicles,20000.0,Projection_country
+USA,Projection-CPS,EV sales,Trucks,FCEV,2035,Vehicles,32.0,Projection_country
+USA,Projection-CPS,EV sales,Vans,BEV,2035,Vehicles,14000.0,Projection_country
+USA,Projection-CPS,EV sales,Vans,FCEV,2035,Vehicles,74.0,Projection_country
+USA,Projection-CPS,EV sales,Vans,PHEV,2035,Vehicles,1100.0,Projection_country
+USA,Projection-CPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,160000.0,Projection_country
+USA,Projection-CPS,EV stock,Buses,BEV,2035,Vehicles,30000.0,Projection_country
+USA,Projection-CPS,EV stock,Buses,FCEV,2035,Vehicles,3700.0,Projection_country
+USA,Projection-CPS,EV stock,Buses,PHEV,2035,Vehicles,1100.0,Projection_country
+USA,Projection-CPS,EV stock,Cars,BEV,2035,Vehicles,15000000.0,Projection_country
+USA,Projection-CPS,EV stock,Cars,FCEV,2035,Vehicles,14000.0,Projection_country
+USA,Projection-CPS,EV stock,Cars,PHEV,2035,Vehicles,4100000.0,Projection_country
+USA,Projection-CPS,EV stock,Trucks,BEV,2035,Vehicles,220000.0,Projection_country
+USA,Projection-CPS,EV stock,Trucks,FCEV,2035,Vehicles,680.0,Projection_country
+USA,Projection-CPS,EV stock,Vans,BEV,2035,Vehicles,160000.0,Projection_country
+USA,Projection-CPS,EV stock,Vans,FCEV,2035,Vehicles,680.0,Projection_country
+USA,Projection-CPS,EV stock,Vans,PHEV,2035,Vehicles,11000.0,Projection_country
+USA,Projection-CPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,21.0,Projection_country
+USA,Projection-CPS,Electricity demand,Buses,EV,2035,GWh,450.0,Projection_country
+USA,Projection-CPS,Electricity demand,Cars,EV,2035,GWh,43000.0,Projection_country
+USA,Projection-CPS,Electricity demand,Trucks,EV,2035,GWh,3600.0,Projection_country
+USA,Projection-CPS,Electricity demand,Vans,EV,2035,GWh,700.0,Projection_country
+USA,Projection-CPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,8.7,Projection_country
+USA,Projection-CPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,73.0,Projection_country
+USA,Projection-CPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,19000.0,Projection_country
+USA,Projection-CPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,750.0,Projection_country
+USA,Projection-CPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,340.0,Projection_country
+USA,Projection-CPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.00015,Projection_country
+USA,Projection-CPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.0013,Projection_country
+USA,Projection-CPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.33,Projection_country
+USA,Projection-CPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.013,Projection_country
+USA,Projection-CPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.0059,Projection_country
+USA,Projection-STEPS,Battery deployment,2 and 3 wheelers,EV,2035,GWh,0.83,Projection_country
+USA,Projection-STEPS,Battery deployment,Buses,EV,2035,GWh,3.4,Projection_country
+USA,Projection-STEPS,Battery deployment,Cars,EV,2035,GWh,260.0,Projection_country
+USA,Projection-STEPS,Battery deployment,Trucks,EV,2035,GWh,38.0,Projection_country
+USA,Projection-STEPS,Battery deployment,Vans,EV,2035,GWh,20.0,Projection_country
+USA,Projection-STEPS,EV charging points,EVSE,Publicly available fast,2035,charging points,93000.0,Projection_country
+USA,Projection-STEPS,EV charging points,EVSE,Publicly available slow,2035,charging points,420000.0,Projection_country
+USA,Projection-STEPS,EV charging points,EVSE,Publicly available ultra-fast,2035,charging points,120000.0,Projection_country
+USA,Projection-STEPS,EV sales,2 and 3 wheelers,BEV,2035,Vehicles,180000.0,Projection_country
+USA,Projection-STEPS,EV sales,Buses,BEV,2035,Vehicles,11000.0,Projection_country
+USA,Projection-STEPS,EV sales,Buses,FCEV,2035,Vehicles,3200.0,Projection_country
+USA,Projection-STEPS,EV sales,Buses,PHEV,2035,Vehicles,32.0,Projection_country
+USA,Projection-STEPS,EV sales,Cars,BEV,2035,Vehicles,2500000.0,Projection_country
+USA,Projection-STEPS,EV sales,Cars,PHEV,2035,Vehicles,640000.0,Projection_country
+USA,Projection-STEPS,EV sales,Trucks,BEV,2035,Vehicles,110000.0,Projection_country
+USA,Projection-STEPS,EV sales,Trucks,FCEV,2035,Vehicles,8200.0,Projection_country
+USA,Projection-STEPS,EV sales,Trucks,PHEV,2035,Vehicles,6900.0,Projection_country
+USA,Projection-STEPS,EV sales,Vans,BEV,2035,Vehicles,220000.0,Projection_country
+USA,Projection-STEPS,EV sales,Vans,FCEV,2035,Vehicles,1700.0,Projection_country
+USA,Projection-STEPS,EV sales,Vans,PHEV,2035,Vehicles,11000.0,Projection_country
+USA,Projection-STEPS,EV stock,2 and 3 wheelers,BEV,2035,Vehicles,650000.0,Projection_country
+USA,Projection-STEPS,EV stock,Buses,BEV,2035,Vehicles,64000.0,Projection_country
+USA,Projection-STEPS,EV stock,Buses,FCEV,2035,Vehicles,17000.0,Projection_country
+USA,Projection-STEPS,EV stock,Buses,PHEV,2035,Vehicles,480.0,Projection_country
+USA,Projection-STEPS,EV stock,Cars,BEV,2035,Vehicles,21000000.0,Projection_country
+USA,Projection-STEPS,EV stock,Cars,FCEV,2035,Vehicles,13000.0,Projection_country
+USA,Projection-STEPS,EV stock,Cars,PHEV,2035,Vehicles,5700000.0,Projection_country
+USA,Projection-STEPS,EV stock,Trucks,BEV,2035,Vehicles,540000.0,Projection_country
+USA,Projection-STEPS,EV stock,Trucks,FCEV,2035,Vehicles,37000.0,Projection_country
+USA,Projection-STEPS,EV stock,Trucks,PHEV,2035,Vehicles,30000.0,Projection_country
+USA,Projection-STEPS,EV stock,Vans,BEV,2035,Vehicles,920000.0,Projection_country
+USA,Projection-STEPS,EV stock,Vans,FCEV,2035,Vehicles,5900.0,Projection_country
+USA,Projection-STEPS,EV stock,Vans,PHEV,2035,Vehicles,47000.0,Projection_country
+USA,Projection-STEPS,Electricity demand,2 and 3 wheelers,EV,2035,GWh,110.0,Projection_country
+USA,Projection-STEPS,Electricity demand,Buses,EV,2035,GWh,1000.0,Projection_country
+USA,Projection-STEPS,Electricity demand,Cars,EV,2035,GWh,62000.0,Projection_country
+USA,Projection-STEPS,Electricity demand,Trucks,EV,2035,GWh,12000.0,Projection_country
+USA,Projection-STEPS,Electricity demand,Vans,EV,2035,GWh,4900.0,Projection_country
+USA,Projection-STEPS,Oil displacement Mlge,2 and 3 wheelers,EV,2035,Million litres gasoline equivalent,45.0,Projection_country
+USA,Projection-STEPS,Oil displacement Mlge,Buses,EV,2035,Million litres gasoline equivalent,160.0,Projection_country
+USA,Projection-STEPS,Oil displacement Mlge,Cars,EV,2035,Million litres gasoline equivalent,28000.0,Projection_country
+USA,Projection-STEPS,Oil displacement Mlge,Trucks,EV,2035,Million litres gasoline equivalent,2400.0,Projection_country
+USA,Projection-STEPS,Oil displacement Mlge,Vans,EV,2035,Million litres gasoline equivalent,2400.0,Projection_country
+USA,Projection-STEPS,"Oil displacement, Mbd",2 and 3 wheelers,EV,2035,Million barrels per day,0.00079,Projection_country
+USA,Projection-STEPS,"Oil displacement, Mbd",Buses,EV,2035,Million barrels per day,0.0028,Projection_country
+USA,Projection-STEPS,"Oil displacement, Mbd",Cars,EV,2035,Million barrels per day,0.48,Projection_country
+USA,Projection-STEPS,"Oil displacement, Mbd",Trucks,EV,2035,Million barrels per day,0.042,Projection_country
+USA,Projection-STEPS,"Oil displacement, Mbd",Vans,EV,2035,Million barrels per day,0.041,Projection_country
+China,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,94.0,Projection_country
+China,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,73.0,Projection_country
+China,Projection-CPS,EV sales share,Buses,EV,2035,percent,82.0,Projection_country
+China,Projection-CPS,EV stock share,Buses,EV,2035,percent,70.0,Projection_country
+China,Projection-CPS,EV sales share,Cars,EV,2035,percent,94.0,Projection_country
+China,Projection-CPS,EV stock share,Cars,EV,2035,percent,59.0,Projection_country
+China,Projection-CPS,EV sales share,Trucks,EV,2035,percent,60.0,Projection_country
+China,Projection-CPS,EV stock share,Trucks,EV,2035,percent,27.0,Projection_country
+China,Projection-CPS,EV sales share,Vans,EV,2035,percent,73.0,Projection_country
+China,Projection-CPS,EV stock share,Vans,EV,2035,percent,39.0,Projection_country
+Europe,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,10.0,Projection_region
+Europe,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,8.0,Projection_region
+Europe,Projection-CPS,EV sales share,Buses,EV,2035,percent,40.0,Projection_region
+Europe,Projection-CPS,EV stock share,Buses,EV,2035,percent,20.0,Projection_region
+Europe,Projection-CPS,EV sales share,Cars,EV,2035,percent,89.0,Projection_region
+Europe,Projection-CPS,EV stock share,Cars,EV,2035,percent,36.0,Projection_region
+Europe,Projection-CPS,EV sales share,Trucks,EV,2035,percent,35.0,Projection_region
+Europe,Projection-CPS,EV stock share,Trucks,EV,2035,percent,11.0,Projection_region
+Europe,Projection-CPS,EV sales share,Vans,EV,2035,percent,85.0,Projection_region
+Europe,Projection-CPS,EV stock share,Vans,EV,2035,percent,26.0,Projection_region
+India,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,20.0,Projection_country
+India,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,14.0,Projection_country
+India,Projection-CPS,EV sales share,Buses,EV,2035,percent,9.0,Projection_country
+India,Projection-CPS,EV stock share,Buses,EV,2035,percent,6.0,Projection_country
+India,Projection-CPS,EV sales share,Cars,EV,2035,percent,5.0,Projection_country
+India,Projection-CPS,EV stock share,Cars,EV,2035,percent,3.0,Projection_country
+India,Projection-CPS,EV sales share,Trucks,EV,2035,percent,0.058,Projection_country
+India,Projection-CPS,EV stock share,Trucks,EV,2035,percent,0.049,Projection_country
+India,Projection-CPS,EV sales share,Vans,EV,2035,percent,2.0,Projection_country
+India,Projection-CPS,EV stock share,Vans,EV,2035,percent,1.0,Projection_country
+Japan,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,14.0,Projection_country
+Japan,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,7.0,Projection_country
+Japan,Projection-CPS,EV sales share,Buses,EV,2035,percent,5.0,Projection_country
+Japan,Projection-CPS,EV stock share,Buses,EV,2035,percent,3.0,Projection_country
+Japan,Projection-CPS,EV sales share,Cars,EV,2035,percent,13.0,Projection_country
+Japan,Projection-CPS,EV stock share,Cars,EV,2035,percent,7.0,Projection_country
+Japan,Projection-CPS,EV sales share,Trucks,EV,2035,percent,0.064,Projection_country
+Japan,Projection-CPS,EV stock share,Trucks,EV,2035,percent,0.059,Projection_country
+Japan,Projection-CPS,EV sales share,Vans,EV,2035,percent,0.94,Projection_country
+Japan,Projection-CPS,EV stock share,Vans,EV,2035,percent,0.6,Projection_country
+Korea,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,11.0,Projection_country
+Korea,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,8.0,Projection_country
+Korea,Projection-CPS,EV sales share,Buses,EV,2035,percent,8.0,Projection_country
+Korea,Projection-CPS,EV stock share,Buses,EV,2035,percent,7.0,Projection_country
+Korea,Projection-CPS,EV sales share,Cars,EV,2035,percent,50.0,Projection_country
+Korea,Projection-CPS,EV stock share,Cars,EV,2035,percent,29.0,Projection_country
+Korea,Projection-CPS,EV sales share,Trucks,EV,2035,percent,0.05,Projection_country
+Korea,Projection-CPS,EV stock share,Trucks,EV,2035,percent,0.036,Projection_country
+Korea,Projection-CPS,EV sales share,Vans,EV,2035,percent,22.0,Projection_country
+Korea,Projection-CPS,EV stock share,Vans,EV,2035,percent,16.0,Projection_country
+Latin America,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,3.0,Projection_region
+Latin America,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,2.0,Projection_region
+Latin America,Projection-CPS,EV sales share,Buses,EV,2035,percent,5.0,Projection_region
+Latin America,Projection-CPS,EV stock share,Buses,EV,2035,percent,3.0,Projection_region
+Latin America,Projection-CPS,EV sales share,Cars,EV,2035,percent,9.0,Projection_region
+Latin America,Projection-CPS,EV stock share,Cars,EV,2035,percent,6.0,Projection_region
+Latin America,Projection-CPS,EV sales share,Trucks,EV,2035,percent,0.27,Projection_region
+Latin America,Projection-CPS,EV stock share,Trucks,EV,2035,percent,0.2,Projection_region
+Latin America,Projection-CPS,EV sales share,Vans,EV,2035,percent,0.87,Projection_region
+Latin America,Projection-CPS,EV stock share,Vans,EV,2035,percent,0.53,Projection_region
+Southeast Asia,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,25.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,9.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales share,Buses,EV,2035,percent,5.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock share,Buses,EV,2035,percent,4.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales share,Cars,EV,2035,percent,36.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock share,Cars,EV,2035,percent,17.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales share,Trucks,EV,2035,percent,0.1,Projection_region
+Southeast Asia,Projection-CPS,EV stock share,Trucks,EV,2035,percent,0.061,Projection_region
+Southeast Asia,Projection-CPS,EV sales share,Vans,EV,2035,percent,2.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock share,Vans,EV,2035,percent,0.89,Projection_region
+USA,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,2.0,Projection_country
+USA,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,2.0,Projection_country
+USA,Projection-CPS,EV sales share,Buses,EV,2035,percent,3.0,Projection_country
+USA,Projection-CPS,EV stock share,Buses,EV,2035,percent,3.0,Projection_country
+USA,Projection-CPS,EV sales share,Cars,EV,2035,percent,8.0,Projection_country
+USA,Projection-CPS,EV stock share,Cars,EV,2035,percent,7.0,Projection_country
+USA,Projection-CPS,EV sales share,Trucks,EV,2035,percent,2.0,Projection_country
+USA,Projection-CPS,EV stock share,Trucks,EV,2035,percent,1.0,Projection_country
+USA,Projection-CPS,EV sales share,Vans,EV,2035,percent,1.0,Projection_country
+USA,Projection-CPS,EV stock share,Vans,EV,2035,percent,1.0,Projection_country
+World,Projection-CPS,EV sales share,2 and 3 wheelers,EV,2035,percent,33.0,_World
+World,Projection-CPS,EV stock share,2 and 3 wheelers,EV,2035,percent,19.0,_World
+World,Projection-CPS,EV sales share,Buses,EV,2035,percent,10.0,_World
+World,Projection-CPS,EV stock share,Buses,EV,2035,percent,11.0,_World
+World,Projection-CPS,EV sales share,Cars,EV,2035,percent,46.0,_World
+World,Projection-CPS,EV stock share,Cars,EV,2035,percent,27.0,_World
+World,Projection-CPS,EV sales share,Trucks,EV,2035,percent,20.0,_World
+World,Projection-CPS,EV stock share,Trucks,EV,2035,percent,9.0,_World
+World,Projection-CPS,EV sales share,Vans,EV,2035,percent,29.0,_World
+World,Projection-CPS,EV stock share,Vans,EV,2035,percent,12.0,_World
+China,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,94.0,Projection_country
+China,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,73.0,Projection_country
+China,Projection-STEPS,EV sales share,Buses,EV,2035,percent,82.0,Projection_country
+China,Projection-STEPS,EV stock share,Buses,EV,2035,percent,70.0,Projection_country
+China,Projection-STEPS,EV sales share,Cars,EV,2035,percent,94.0,Projection_country
+China,Projection-STEPS,EV stock share,Cars,EV,2035,percent,59.0,Projection_country
+China,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,60.0,Projection_country
+China,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,27.0,Projection_country
+China,Projection-STEPS,EV sales share,Vans,EV,2035,percent,73.0,Projection_country
+China,Projection-STEPS,EV stock share,Vans,EV,2035,percent,39.0,Projection_country
+Europe,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,47.0,Projection_region
+Europe,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,16.0,Projection_region
+Europe,Projection-STEPS,EV sales share,Buses,EV,2035,percent,61.0,Projection_region
+Europe,Projection-STEPS,EV stock share,Buses,EV,2035,percent,23.0,Projection_region
+Europe,Projection-STEPS,EV sales share,Cars,EV,2035,percent,85.0,Projection_region
+Europe,Projection-STEPS,EV stock share,Cars,EV,2035,percent,34.0,Projection_region
+Europe,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,36.0,Projection_region
+Europe,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,12.0,Projection_region
+Europe,Projection-STEPS,EV sales share,Vans,EV,2035,percent,81.0,Projection_region
+Europe,Projection-STEPS,EV stock share,Vans,EV,2035,percent,22.0,Projection_region
+India,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,58.0,Projection_country
+India,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,28.0,Projection_country
+India,Projection-STEPS,EV sales share,Buses,EV,2035,percent,56.0,Projection_country
+India,Projection-STEPS,EV stock share,Buses,EV,2035,percent,19.0,Projection_country
+India,Projection-STEPS,EV sales share,Cars,EV,2035,percent,24.0,Projection_country
+India,Projection-STEPS,EV stock share,Cars,EV,2035,percent,10.0,Projection_country
+India,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,3.0,Projection_country
+India,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,0.88,Projection_country
+India,Projection-STEPS,EV sales share,Vans,EV,2035,percent,19.0,Projection_country
+India,Projection-STEPS,EV stock share,Vans,EV,2035,percent,5.0,Projection_country
+Japan,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,59.0,Projection_country
+Japan,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,16.0,Projection_country
+Japan,Projection-STEPS,EV sales share,Buses,EV,2035,percent,29.0,Projection_country
+Japan,Projection-STEPS,EV stock share,Buses,EV,2035,percent,9.0,Projection_country
+Japan,Projection-STEPS,EV sales share,Cars,EV,2035,percent,20.0,Projection_country
+Japan,Projection-STEPS,EV stock share,Cars,EV,2035,percent,8.0,Projection_country
+Japan,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,11.0,Projection_country
+Japan,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,3.0,Projection_country
+Japan,Projection-STEPS,EV sales share,Vans,EV,2035,percent,15.0,Projection_country
+Japan,Projection-STEPS,EV stock share,Vans,EV,2035,percent,4.0,Projection_country
+Korea,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,60.0,Projection_country
+Korea,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,18.0,Projection_country
+Korea,Projection-STEPS,EV sales share,Buses,EV,2035,percent,48.0,Projection_country
+Korea,Projection-STEPS,EV stock share,Buses,EV,2035,percent,24.0,Projection_country
+Korea,Projection-STEPS,EV sales share,Cars,EV,2035,percent,60.0,Projection_country
+Korea,Projection-STEPS,EV stock share,Cars,EV,2035,percent,31.0,Projection_country
+Korea,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,11.0,Projection_country
+Korea,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,4.0,Projection_country
+Korea,Projection-STEPS,EV sales share,Vans,EV,2035,percent,57.0,Projection_country
+Korea,Projection-STEPS,EV stock share,Vans,EV,2035,percent,25.0,Projection_country
+Latin America,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,33.0,Projection_region
+Latin America,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,11.0,Projection_region
+Latin America,Projection-STEPS,EV sales share,Buses,EV,2035,percent,27.0,Projection_region
+Latin America,Projection-STEPS,EV stock share,Buses,EV,2035,percent,10.0,Projection_region
+Latin America,Projection-STEPS,EV sales share,Cars,EV,2035,percent,25.0,Projection_region
+Latin America,Projection-STEPS,EV stock share,Cars,EV,2035,percent,11.0,Projection_region
+Latin America,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,1.0,Projection_region
+Latin America,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,0.39,Projection_region
+Latin America,Projection-STEPS,EV sales share,Vans,EV,2035,percent,8.0,Projection_region
+Latin America,Projection-STEPS,EV stock share,Vans,EV,2035,percent,2.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,45.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,14.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales share,Buses,EV,2035,percent,33.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock share,Buses,EV,2035,percent,17.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales share,Cars,EV,2035,percent,58.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock share,Cars,EV,2035,percent,23.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,3.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,0.94,Projection_region
+Southeast Asia,Projection-STEPS,EV sales share,Vans,EV,2035,percent,11.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock share,Vans,EV,2035,percent,3.0,Projection_region
+USA,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,32.0,Projection_country
+USA,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,6.0,Projection_country
+USA,Projection-STEPS,EV sales share,Buses,EV,2035,percent,11.0,Projection_country
+USA,Projection-STEPS,EV stock share,Buses,EV,2035,percent,7.0,Projection_country
+USA,Projection-STEPS,EV sales share,Cars,EV,2035,percent,20.0,Projection_country
+USA,Projection-STEPS,EV stock share,Cars,EV,2035,percent,10.0,Projection_country
+USA,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,12.0,Projection_country
+USA,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,3.0,Projection_country
+USA,Projection-STEPS,EV sales share,Vans,EV,2035,percent,19.0,Projection_country
+USA,Projection-STEPS,EV stock share,Vans,EV,2035,percent,6.0,Projection_country
+World,Projection-STEPS,EV sales share,2 and 3 wheelers,EV,2035,percent,56.0,_World
+World,Projection-STEPS,EV stock share,2 and 3 wheelers,EV,2035,percent,27.0,_World
+World,Projection-STEPS,EV sales share,Buses,EV,2035,percent,23.0,_World
+World,Projection-STEPS,EV stock share,Buses,EV,2035,percent,16.0,_World
+World,Projection-STEPS,EV sales share,Cars,EV,2035,percent,53.0,_World
+World,Projection-STEPS,EV stock share,Cars,EV,2035,percent,28.0,_World
+World,Projection-STEPS,EV sales share,Trucks,EV,2035,percent,23.0,_World
+World,Projection-STEPS,EV stock share,Trucks,EV,2035,percent,10.0,_World
+World,Projection-STEPS,EV sales share,Vans,EV,2035,percent,35.0,_World
+World,Projection-STEPS,EV stock share,Vans,EV,2035,percent,13.0,_World
+World,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,64.0,_World
+World,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,63.0,_World
+China,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,71.0,Projection_country
+China,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,71.0,Projection_country
+Europe,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,46.0,Projection_region
+Europe,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,47.0,Projection_region
+India,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,46.0,Projection_country
+India,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,49.0,Projection_country
+Latin America,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,38.0,Projection_region
+Latin America,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,39.0,Projection_region
+Japan,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,47.0,Projection_country
+Japan,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,47.0,Projection_country
+Korea,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,34.0,Projection_country
+Korea,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,34.0,Projection_country
+Southeast Asia,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,64.0,Projection_region
+Southeast Asia,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,63.0,Projection_region
+USA,Projection-CPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,67.0,Projection_country
+USA,Projection-STEPS,Average capacity per EVSE,EV,EV,2035,kW/EVSE,63.0,Projection_country
+World,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,3.4,_World
+World,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,3.4,_World
+China,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,4.8,Projection_country
+China,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,4.8,Projection_country
+Europe,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,1.5,Projection_region
+Europe,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,1.5,Projection_region
+India,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,6.6,Projection_country
+India,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,5.2,Projection_country
+Latin America,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,1.2,Projection_region
+Latin America,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,1.1,Projection_region
+Japan,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,0.82,Projection_country
+Japan,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,0.79,Projection_country
+Korea,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,3.5,Projection_country
+Korea,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,3.5,Projection_country
+Southeast Asia,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,1.7,Projection_region
+Southeast Asia,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,1.6,Projection_region
+USA,Projection-CPS,Average capacity per EV,EV,EV,2035,kW/EV,1.5,Projection_country
+USA,Projection-STEPS,Average capacity per EV,EV,EV,2035,kW/EV,1.4,Projection_country
+World,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,19.0,_World
+World,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,19.0,_World
+China,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,15.0,Projection_country
+China,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,15.0,Projection_country
+Europe,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,30.0,Projection_region
+Europe,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,30.0,Projection_region
+India,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,7.0,Projection_country
+India,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,9.4,Projection_country
+Latin America,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,32.0,Projection_region
+Latin America,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,34.0,Projection_region
+Japan,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,57.0,Projection_country
+Japan,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,59.0,Projection_country
+Korea,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,9.7,Projection_country
+Korea,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,9.8,Projection_country
+Southeast Asia,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,37.0,Projection_region
+Southeast Asia,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,40.0,Projection_region
+USA,Projection-CPS,Electric LDVs per charging point,EV,EV,2035,vehicles,45.0,Projection_country
+USA,Projection-STEPS,Electric LDVs per charging point,EV,EV,2035,vehicles,44.0,Projection_country
+China,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,16000000.0,Projection_country
+China,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,120000.0,Projection_country
+China,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,26000000.0,Projection_country
+China,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,910000.0,Projection_country
+China,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,960000.0,Projection_country
+China,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,120000000.0,Projection_country
+China,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,1700000.0,Projection_country
+China,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,260000000.0,Projection_country
+China,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,8100000.0,Projection_country
+China,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,6400000.0,Projection_country
+China,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,16000000.0,Projection_country
+China,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,120000.0,Projection_country
+China,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,26000000.0,Projection_country
+China,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,940000.0,Projection_country
+China,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,960000.0,Projection_country
+China,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,120000000.0,Projection_country
+China,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,1700000.0,Projection_country
+China,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,260000000.0,Projection_country
+China,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,8100000.0,Projection_country
+China,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,6400000.0,Projection_country
+Europe,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,220000.0,Projection_region
+Europe,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,37000.0,Projection_region
+Europe,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,15000000.0,Projection_region
+Europe,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,190000.0,Projection_region
+Europe,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,1700000.0,Projection_region
+Europe,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,3600000.0,Projection_region
+Europe,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,360000.0,Projection_region
+Europe,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,120000000.0,Projection_region
+Europe,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,1100000.0,Projection_region
+Europe,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,11000000.0,Projection_region
+Europe,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,990000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,56000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,14000000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,200000.0,Projection_region
+Europe,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,1600000.0,Projection_region
+Europe,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,7100000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,430000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,110000000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,1200000.0,Projection_region
+Europe,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,9200000.0,Projection_region
+India,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,4900000.0,Projection_country
+India,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,12000.0,Projection_country
+India,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,430000.0,Projection_country
+India,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,260.0,Projection_country
+India,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,14000.0,Projection_country
+India,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,44000000.0,Projection_country
+India,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,140000.0,Projection_country
+India,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,3500000.0,Projection_country
+India,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,3400.0,Projection_country
+India,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,150000.0,Projection_country
+India,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,14000000.0,Projection_country
+India,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,78000.0,Projection_country
+India,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,2100000.0,Projection_country
+India,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,13000.0,Projection_country
+India,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,130000.0,Projection_country
+India,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,90000000.0,Projection_country
+India,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,450000.0,Projection_country
+India,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,11000000.0,Projection_country
+India,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,61000.0,Projection_country
+India,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,570000.0,Projection_country
+Japan,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,38000.0,Projection_country
+Japan,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,530.0,Projection_country
+Japan,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,460000.0,Projection_country
+Japan,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,100.0,Projection_country
+Japan,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,4900.0,Projection_country
+Japan,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,610000.0,Projection_country
+Japan,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,6300.0,Projection_country
+Japan,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,4000000.0,Projection_country
+Japan,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,1500.0,Projection_country
+Japan,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,69000.0,Projection_country
+Japan,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,170000.0,Projection_country
+Japan,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,3200.0,Projection_country
+Japan,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,700000.0,Projection_country
+Japan,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,18000.0,Projection_country
+Japan,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,77000.0,Projection_country
+Japan,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,1300000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,18000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,4800000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,88000.0,Projection_country
+Japan,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,420000.0,Projection_country
+Korea,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,8000.0,Projection_country
+Korea,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,5000.0,Projection_country
+Korea,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,740000.0,Projection_country
+Korea,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,19.0,Projection_country
+Korea,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,41000.0,Projection_country
+Korea,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,200000.0,Projection_country
+Korea,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,50000.0,Projection_country
+Korea,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,8100000.0,Projection_country
+Korea,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,200.0,Projection_country
+Korea,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,560000.0,Projection_country
+Korea,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,43000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,31000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,880000.0,Projection_country
+Korea,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,4200.0,Projection_country
+Korea,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,100000.0,Projection_country
+Korea,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,420000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,170000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,8600000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,20000.0,Projection_country
+Korea,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,870000.0,Projection_country
+Latin America,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,190000.0,Projection_region
+Latin America,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,6300.0,Projection_region
+Latin America,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,710000.0,Projection_region
+Latin America,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,1200.0,Projection_region
+Latin America,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,14000.0,Projection_region
+Latin America,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,1800000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,75000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,6900000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,16000.0,Projection_region
+Latin America,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,150000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,2100000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,35000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,2000000.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,4600.0,Projection_region
+Latin America,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,120000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,9200000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,220000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,13000000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,31000.0,Projection_region
+Latin America,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,570000.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,5100000.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,3900.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,1700000.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,400.0,Projection_region
+Southeast Asia,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,8500.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,30000000.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,29000.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,13000000.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,4200.0,Projection_region
+Southeast Asia,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,88000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,9300000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,27000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,2700000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,13000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,55000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,47000000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,120000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,18000000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,63000.0,Projection_region
+Southeast Asia,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,280000.0,Projection_region
+USA,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,9900.0,Projection_country
+USA,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,3300.0,Projection_country
+USA,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,1200000.0,Projection_country
+USA,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,20000.0,Projection_country
+USA,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,15000.0,Projection_country
+USA,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,160000.0,Projection_country
+USA,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,31000.0,Projection_country
+USA,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,19000000.0,Projection_country
+USA,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,220000.0,Projection_country
+USA,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,170000.0,Projection_country
+USA,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,180000.0,Projection_country
+USA,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,11000.0,Projection_country
+USA,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,3100000.0,Projection_country
+USA,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,120000.0,Projection_country
+USA,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,230000.0,Projection_country
+USA,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,650000.0,Projection_country
+USA,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,64000.0,Projection_country
+USA,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,27000000.0,Projection_country
+USA,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,570000.0,Projection_country
+USA,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,970000.0,Projection_country
+World,Projection-CPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,27000000.0,_World
+World,Projection-CPS,EV sales,Buses,EV,2035,Vehicles,200000.0,_World
+World,Projection-CPS,EV sales,Cars,EV,2035,Vehicles,49000000.0,_World
+World,Projection-CPS,EV sales,Trucks,EV,2035,Vehicles,1100000.0,_World
+World,Projection-CPS,EV sales,Vans,EV,2035,Vehicles,3200000.0,_World
+World,Projection-CPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,210000000.0,_World
+World,Projection-CPS,EV stock,Buses,EV,2035,Vehicles,2500000.0,_World
+World,Projection-CPS,EV stock,Cars,EV,2035,Vehicles,450000000.0,_World
+World,Projection-CPS,EV stock,Trucks,EV,2035,Vehicles,9500000.0,_World
+World,Projection-CPS,EV stock,Vans,EV,2035,Vehicles,21000000.0,_World
+World,Projection-STEPS,EV sales,2 and 3 wheelers,EV,2035,Vehicles,47000000.0,_World
+World,Projection-STEPS,EV sales,Buses,EV,2035,Vehicles,460000.0,_World
+World,Projection-STEPS,EV sales,Cars,EV,2035,Vehicles,55000000.0,_World
+World,Projection-STEPS,EV sales,Trucks,EV,2035,Vehicles,1300000.0,_World
+World,Projection-STEPS,EV sales,Vans,EV,2035,Vehicles,3800000.0,_World
+World,Projection-STEPS,EV stock,2 and 3 wheelers,EV,2035,Vehicles,300000000.0,_World
+World,Projection-STEPS,EV stock,Buses,EV,2035,Vehicles,3600000.0,_World
+World,Projection-STEPS,EV stock,Cars,EV,2035,Vehicles,470000000.0,_World
+World,Projection-STEPS,EV stock,Trucks,EV,2035,Vehicles,10000000.0,_World
+World,Projection-STEPS,EV stock,Vans,EV,2035,Vehicles,22000000.0,_World

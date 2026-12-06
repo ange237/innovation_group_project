@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-12-05T17:54:53.458954+00:00",
+  "config": {
+    "present_file": "outputs/step3/present_score.csv",
+    "present_alternatives_file": "outputs/step3/robustness_ranks.csv",
+    "future_file": "outputs/step4/future_score.csv",
+    "future_alternative_file": "outputs/step4/fairness/fairness_compare.csv",
+    "gaps_file": "outputs/step4/client_gaps.csv",
+    "client": "TOYOTA MOTOR",
+    "bubble": "newest_families",
+    "stable_share": 0.75,
+    "acquirable": [
+      "AULTON",
+      "BOZHON PRECISION INDUSTRY TECHNOLOGY"
+    ]
+  },
+  "medians": {
+    "future": 105.81,
+    "present": 71.18
+  },
+  "future_only": [
+    "CHINA FAW",
+    "RIVIAN",
+    "SUNGROW POWER SUPPLY"
+  ],
+  "versions": {
+    "present": [
+      "ours",
+      "equal",
+      "size first",
+      "impact first",
+      "without volume",
+      "without influence",
+      "without success",
+      "without globalization",
+      "ours, mean method",
+      "strict: 5-year citations, raw grant share",
+      "influence: 5-year citations, CPC subclass x year",
+      "no small-portfolio adjustment",
+      "reference pool: all 267 companies with >= 10 families"
+    ],
+    "future": [
+      "official",
+      "recipe",
+      "same-year rule"
+    ]
+  },
+  "pairs": 39,
+  "groups": {
+    "Leader": 8,
+    "Niche player": 8,
+    "Challenger": 4,
+    "Visionary": 4,
+    "future only": 3,
+    "client": 1
+  }
+}

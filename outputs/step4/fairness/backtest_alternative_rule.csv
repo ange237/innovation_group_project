@@ -1,0 +1,5 @@
+,kind,average_precision,roc_auc,precision_at_1871,recall_at_1871,lift
+Boosted trees (alternative rule),model,0.2892,0.6565,0.3463,0.1961,1.6379
+Baseline: originality alone,baseline,0.2278,0.5839,0.2598,0.1471,1.2905
+Baseline: countries at first publication,baseline,0.2055,0.5331,0.2346,0.1329,1.1642
+Random ranking,random,0.1765,0.5,0.1765,0.1,1.0

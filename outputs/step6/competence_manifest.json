@@ -1,0 +1,97 @@
+{
+  "created_utc": "2026-12-05T17:54:56.994438+00:00",
+  "config": {
+    "pick": "STATE GRID (CN)",
+    "second": "AULTON",
+    "client": "TOYOTA MOTOR",
+    "recent_years": [
+      2015,
+      2022
+    ],
+    "halves": [
+      [
+        2015,
+        2018
+      ],
+      [
+        2019,
+        2022
+      ]
+    ],
+    "outcome_years": [
+      2008,
+      2020
+    ],
+    "active_years": [
+      2010,
+      2022
+    ],
+    "min_families": 5,
+    "domains": {
+      "H02J": "power grids and battery charging circuits",
+      "H01M": "batteries and cells",
+      "G06Q": "business methods (billing, operations)",
+      "G06N": "artificial intelligence",
+      "G06F": "computing",
+      "H04L": "data networks",
+      "B60L": "electric vehicle propulsion and charging",
+      "B60K": "vehicle drive arrangements",
+      "B60S": "vehicle servicing (incl. battery exchange stations)",
+      "Y02T": "climate tag, transport",
+      "Y02E": "climate tag, energy",
+      "Y04S": "smart grids tag"
+    },
+    "labels": {
+      "B60L53/00": "charging of EVs, general",
+      "B60L53/10": "energy transfer station to vehicle",
+      "B60L53/11": "DC charging controlled by the station",
+      "B60L53/12": "inductive (wireless) charging",
+      "B60L53/122": "wireless, primary-coil drive circuits",
+      "B60L53/124": "wireless, foreign-object detection",
+      "B60L53/126": "wireless, vehicle-station pairing",
+      "B60L53/14": "conductive (plug) charging",
+      "B60L53/16": "connectors",
+      "B60L53/18": "charging cables",
+      "B60L53/20": "converters located in the vehicle",
+      "B60L53/22": "charging converter construction",
+      "B60L53/24": "charging via the propulsion converter",
+      "B60L53/30": "charging station construction",
+      "B60L53/302": "cooling of charging equipment",
+      "B60L53/305": "station communication interfaces",
+      "B60L53/31": "charging columns",
+      "B60L53/32": "charging at short stops along the route",
+      "B60L53/34": "plug-like devices for inductive charging",
+      "B60L53/35": "automatic positioning of charger and vehicle",
+      "B60L53/36": "positioning the vehicle",
+      "B60L53/37": "optical positioning",
+      "B60L53/38": "positioning for inductive charging",
+      "B60L53/39": "position-activated primary coils",
+      "B60L53/50": "stations with storage or generation",
+      "B60L53/51": "solar-powered stations",
+      "B60L53/52": "wind-powered stations",
+      "B60L53/53": "stations with batteries",
+      "B60L53/54": "fuel-cell stations",
+      "B60L53/55": "stations with capacitors",
+      "B60L53/56": "stations with mechanical storage (flywheels)",
+      "B60L53/57": "off-grid stations",
+      "B60L53/60": "monitoring and control of stations",
+      "B60L53/62": "control by charging parameters",
+      "B60L53/63": "control by grid capacity",
+      "B60L53/64": "energy-cost optimisation",
+      "B60L53/65": "vehicle or battery identification",
+      "B60L53/66": "data exchange station-vehicle",
+      "B60L53/665": "metering, billing and payment",
+      "B60L53/67": "controlling several stations",
+      "B60L53/68": "remote monitoring and control",
+      "B60L53/80": "battery swapping",
+      "B60L55/00": "vehicle-to-grid (V2G)"
+    }
+  },
+  "winner_rule": "year_and_office",
+  "inputs": {
+    "step4_extract": "2026-12-03T14:31:37.006227+00:00",
+    "step3_extract": "2026-12-03T13:31:25.690739+00:00",
+    "sector_family_applicants_sha256": "f1652e30d884b0f66408b9ee2580a13ab212d70d2c04e6b761c348ec5ee06269",
+    "firms_file_sha256": "d0cd15bb22055b809581a88d371bf88afcc73f8bcd33fd40e293b4249c7a85d1"
+  }
+}

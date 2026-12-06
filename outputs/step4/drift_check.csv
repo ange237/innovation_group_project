@@ -1,0 +1,15 @@
+,train,test,newest
+n_inventors,2.619,2.897,3.42
+n_applicants,1.897,1.163,1.171
+academic,0.066,0.095,0.084
+family_size_pub,2.28,1.574,1.457
+pct_pub,0.386,0.151,0.136
+backward_pat,17.251,10.751,8.561
+backward_npl,2.219,0.81,0.451
+originality,0.79,0.736,0.739
+new_pair,0.214,0.141,0.117
+new_pair_far,0.177,0.112,0.09
+n_groups,6.407,5.307,4.596
+n_subclasses,3.945,3.49,3.173
+hot_subfield,0.479,0.481,0.598
+young_subfield,0.007,0.0,0.0

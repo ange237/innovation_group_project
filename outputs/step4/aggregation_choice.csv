@@ -1,0 +1,5 @@
+,spearman_with_number_of_families,spearman_with_real_success,size_free,used,meaning
+mean,0.276,0.451,True,True,average of all its new families
+top_decile,0.237,0.109,True,False,share of its new families in the sector's top 10%
+top3,0.474,-0.038,True,False,average of its 3 best new families
+max,0.43,0.007,True,False,its single best new family

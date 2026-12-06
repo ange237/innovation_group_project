@@ -1,0 +1,170 @@
+{
+  "run_utc": "2026-12-05T17:54:17.645522+00:00",
+  "sources": [
+    {
+      "source_id": "IEA_LOCAL_2026",
+      "file": "data/external/EV data by country 2026.xlsx",
+      "sha256": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a",
+      "sheet": "GEVO_EV_2026",
+      "status": "local_workbook_read",
+      "publisher": "International Energy Agency",
+      "edition": "Global EV Outlook 2026",
+      "source_url": "https://www.iea.org/reports/global-ev-outlook-2026",
+      "network_access": false,
+      "pdf_extraction": false
+    },
+    {
+      "source_id": "EC_AFIR",
+      "publisher": "European Commission",
+      "source_url": "https://transport.ec.europa.eu/transport-themes/clean-transport/alternative-fuels-sustainable-mobility-europe/alternative-fuels-infrastructure_en",
+      "file": "data/external/online_sources/EC_AFIR/source.html",
+      "sha256": "287695fcbe91d3269162532a52275054caaf53f0e0feccb650dae386befcb3b3",
+      "retrieved_utc": "2026-11-23T16:48:15+00:00",
+      "status": "verified_official_snapshot",
+      "network_access": false,
+      "pdf_extraction": false
+    },
+    {
+      "source_id": "IEA_SPENDING",
+      "file": "data/external/iea_spending/policies.json",
+      "sha256": "2be67e9a5f6e71dc8d000d043e579014757775db3c39e989a85a2d44df786136",
+      "source_url": "https://www.iea.org/data-and-statistics/data-tools/government-energy-spending-tracker-policy-database",
+      "status": "local_verified_source",
+      "description": "Government commitments in the original visualization dataset",
+      "vintage": "Website update 2024-09-26; downloaded 2026-11-25",
+      "network_access": false,
+      "pdf_extraction": false
+    },
+    {
+      "source_id": "EUROSTAT_NRG_PC_205",
+      "file": "data/external/Eurostat_nrg_pc_205.xlsx",
+      "sha256": "e9bac63df2db38c657da735661ea20b7ff7091fb8818808834dac0323c514cc0",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=en",
+      "status": "local_verified_source",
+      "description": "Non-household electricity prices by semester, consumption, currency and tax",
+      "vintage": "2021-S2 to 2026-S1; updated 2026-10-19",
+      "network_access": false,
+      "pdf_extraction": false
+    },
+    {
+      "source_id": "SOCIAL_SURVEYS",
+      "file": "data/external/social/social_pest_observations.csv",
+      "sha256": "2c42b634fedb95b5faa08478cdc71ae36f8cec20b42c448af25cdf8c15188169",
+      "source_url": "See row-level source_url and PDF page in social_time_series.csv",
+      "status": "local_verified_source",
+      "description": "Verified transcription of DfT/Ipsos and Pew published figures",
+      "vintage": "England 2021-2023; USA 2021-2026",
+      "network_access": false,
+      "pdf_extraction": false
+    }
+  ],
+  "validation": {
+    "source_rows": 49375,
+    "rows_after_deduplication": 49360,
+    "duplicate_rows_removed": 15,
+    "sheet": "GEVO_EV_2026"
+  },
+  "historical_year_min": 2010,
+  "historical_year_max": 2025,
+  "scenario_categories": [
+    "Projection-CPS",
+    "Projection-STEPS"
+  ],
+  "regions_plotted": [
+    "World",
+    "China",
+    "Europe",
+    "USA",
+    "Japan"
+  ],
+  "figures": [
+    "iea_01_ev_demand.png",
+    "iea_02_public_charging_mix.png",
+    "iea_03_infrastructure_indicators.png",
+    "iea_04_adoption.png"
+  ],
+  "missing_policy_evidence": false,
+  "political_pillar_complete": false,
+  "rules": [
+    "World and regional aggregates are retained as supplied and never added to countries.",
+    "EV totals are not added to BEV/PHEV components; EV excludes FCEV per workbook definitions.",
+    "All three public charger types must be observed before computing a total.",
+    "Historical IEA data is independent of incomplete PATSTAT years.",
+    "Workbook values are rounded estimates; derived ratios inherit rounding uncertainty."
+  ],
+  "method": "local_multisource_pest_v2",
+  "additional_figures": [
+    "pest_05_public_support.png",
+    "pest_06_electricity_prices.png",
+    "pest_07_social_trends.png"
+  ],
+  "verified_source_files": [
+    {
+      "file": "data/external/Eurostat_nrg_pc_205.xlsx",
+      "sha256": "e9bac63df2db38c657da735661ea20b7ff7091fb8818808834dac0323c514cc0"
+    },
+    {
+      "file": "data/external/Eurostat_nrg_pc_205_structure.xml.gz",
+      "sha256": "a6d5b030cf799e0c38e66f7dba920aeb957dd4b657fa492d81fe049b67eb0c38"
+    },
+    {
+      "file": "data/external/EV data by country 2026.xlsx",
+      "sha256": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a"
+    },
+    {
+      "file": "data/external/IEA_Government_Energy_Spending.xlsx",
+      "sha256": "ffded637b8d2dea1115d0403a711b2a36fe54737631e144b66c99c2da5516c68"
+    },
+    {
+      "file": "data/external/iea_spending/categories.json",
+      "sha256": "e66b6177b7e5bb68452315e750364d516667a193422de172be7b51e4074874f8"
+    },
+    {
+      "file": "data/external/iea_spending/policies.json",
+      "sha256": "2be67e9a5f6e71dc8d000d043e579014757775db3c39e989a85a2d44df786136"
+    },
+    {
+      "file": "data/external/iea_spending/provenance.json",
+      "sha256": "8bfccd4e5c56d0e3442db9397706b4ab5e91cf825ce78fb15f268f7eea845b45"
+    },
+    {
+      "file": "data/external/iea_spending/source_page.html",
+      "sha256": "0b2257cf79fdf99b200991f839dcde05249b9ec69188ee63dad3d93d19ffa691"
+    },
+    {
+      "file": "data/external/online_sources/EC_AFIR/metadata.json",
+      "sha256": "7610f077204b830451cad83275dfacf9bbe8f5930c014985f655e56cda56de7f"
+    },
+    {
+      "file": "data/external/online_sources/EC_AFIR/source.html",
+      "sha256": "287695fcbe91d3269162532a52275054caaf53f0e0feccb650dae386befcb3b3"
+    },
+    {
+      "file": "data/external/online_sources/EC_AFIR/source.txt",
+      "sha256": "517e7c96627d0d855adb5e7d0d4a1c5cb3ec6f56b32f1d5d209273642cb34e98"
+    },
+    {
+      "file": "data/external/social/report_sources.json",
+      "sha256": "bae833a32b00352e58b011cd0fcd098968f5d5b3741c27904af1740f273bb915"
+    },
+    {
+      "file": "data/external/social/social_pest_observations.csv",
+      "sha256": "2c42b634fedb95b5faa08478cdc71ae36f8cec20b42c448af25cdf8c15188169"
+    },
+    {
+      "file": "data/external/Social_PEST_Time_Series.xlsx",
+      "sha256": "d46586a34f87d284bec5cbccff7812961c7222e80ced9ed906e52bbc3334e8dc"
+    }
+  ],
+  "electricity_definition": {
+    "band": "IC",
+    "tax": "Excluding VAT and other recoverable taxes and levies",
+    "currency": "EUR"
+  },
+  "limitations": [
+    "Policy commitments are not annual payments and source status is not revalidated for 2026.",
+    "Electricity is a general non-household band, not a charging-operator tariff.",
+    "Social survey populations and elicitation differ; no interpolation or global pooling.",
+    "Sources have different observation periods and must not be interpreted as causal patent-growth explanations."
+  ]
+}

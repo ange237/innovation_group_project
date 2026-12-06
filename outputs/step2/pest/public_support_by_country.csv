@@ -1,0 +1,76 @@
+country,government_usd_bn,charging_usd_bn,charging_allocation_rows,charging_share_energy_pct,charging_record_available,interpretation
+United States,593.69791,13.33756,6,2.246522983380555,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Germany,466.42286232361,6.569829189,13,1.408556423729026,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+People's Republic of China,289.449141436,1.311373264,3,0.4530582669874519,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Italy,180.3196018,0.102797696,1,0.057008608589329754,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+France,169.397911215,0.475409074,3,0.28064636133358833,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Canada,101.5024508637,0.11258968999999999,2,0.11092312455704956,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Poland,97.738697564,0.23788754,1,0.24339135463129077,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Japan,95.443103011,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Spain,90.34853519800001,1.35533085,1,1.5001138059734722,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+India,81.56026796,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+United Kingdom,77.82509414260001,1.6813503760000001,4,2.1604218980053376,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Norway,64.449678126,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Indonesia,63.28342472,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Australia,58.335293613,0.047288624,3,0.08106348844957516,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Netherlands,57.832562048,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Korea,37.450206497,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Austria,36.750217593,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Malaysia,34.872027948,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Ireland,33.673924407,1.211236538,3,3.5969568719118854,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Czech Republic,31.3028717078,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Mexico,29.09852028,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Nigeria,19.314714355,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Denmark,18.706013309,0.17961676,5,0.960208661423229,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Finland,16.602867339,0.023653243,1,0.14246480753621832,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Turkiye,16.262791927000002,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Greece,15.702109096,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Romania,14.732210741000001,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Sweden,14.305964711,0.011270974,2,0.07878513772184574,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Belgium,11.632181961,0.001946283,1,0.01673188234611042,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Portugal,11.422966107,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Peru,11.035000442,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Hungary,9.607058368,0.024004152,1,0.24985954160490015,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Brazil,9.321670538000001,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Croatia,8.430060554,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Singapore,7.852925291,0.005954685,1,0.07582760282750282,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+United Arab Emirates,7.624234173,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Switzerland,6.8312727760000005,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Thailand,6.735380427,0.127821365,1,1.8977601396886916,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Lithuania,5.552587061,0.22624792,5,4.074639758268889,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Slovak Republic,5.518596478999999,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Bangladesh,5.3475678460000005,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Oman,4.1684005200000005,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Morocco,3.852832576,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Viet Nam,3.498535553,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Bulgaria,3.486875543,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Colombia,3.3330451284500002,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Estonia,2.574024553,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Latvia,2.4574331270000003,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Chinese Taipei,2.43602557,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Tunisia,2.263239549,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+South Africa,2.007891026,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Slovenia,1.878087356,0.009165632,1,0.4880301212144469,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+New Zealand,1.840003132,0.0077375,1,0.42051558855716115,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Argentina,1.41536794943,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Cameroon,1.242465648,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Luxembourg,1.1721974259999999,0.094925535,3,8.098084238584567,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Cote D'ivoire,1.121907584,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Israel,0.760585854,0.023511451000000003,3,3.091229067218492,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Kenya,0.6628000017,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Cyprus,0.640519822,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Chile,0.6400993395734,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Malta,0.5625,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Honduras,0.39277755000000003,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Albania,0.24769627,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Cambodia,0.2343,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Uganda,0.20150072400000002,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Hong Kong (China),0.191536145,0.191536145,1,100.0,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Saudi Arabia,0.182666667,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Guatemala,0.13167746600000002,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Philippines,0.126971493,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+United Republic of Tanzania,0.081688809,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Iceland,0.075929939,0.001986328,1,2.616001048018753,True,Tracker commitments; not annual payments or a comprehensive fiscal total
+Nicaragua,0.064112535,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Bosnia and Herzegovina,0.013548273,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total
+Saint Lucia,0.011814815,,0,,False,Tracker commitments; not annual payments or a comprehensive fiscal total

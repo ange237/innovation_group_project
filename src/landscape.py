@@ -282,18 +282,18 @@ import json
 from pathlib import Path
 from scipy import stats
 from settings import ROOT, OUTPUT_DIR, STEP0_DIR, _cfg
-from patstat_queries import sector_family_cpc, sector_family_members, comparison_family_counts, patstat, first_patent_ever
-from competition_context import CODE_LABELS, run_integrated_context, pest_strategy_review, READING_GUIDE as INTEGRATED_READING_GUIDE
+from patstat_queries import sector_family_cpc, sector_family_members, comparison_family_counts, patstat
 
 STEP2_DIR = OUTPUT_DIR / "step2"
 STEP2_CONFIG = _cfg["step2"]
-STEP2_CONFIG.setdefault("subfield_labels", CODE_LABELS)
 SPLIT_YEAR = STEP2_CONFIG["split_year"]
 WINDOW = STEP2_CONFIG["window"]
 PAST_PERIOD = tuple(STEP2_CONFIG["past_period"])
 RECENT_PERIOD = tuple(STEP2_CONFIG["recent_period"])
 MIN_GROWTH_BASE = STEP2_CONFIG["min_growth_base"]
 SUBFIELD_CPC_PREFIXES = tuple(p.replace(" ", "") for p in STEP2_CONFIG["subfield_cpc_prefixes"])
+SCREEN_WINDOW = tuple(STEP2_CONFIG["screen_present_window"])
+CLIENT = STEP2_CONFIG["client"]
 
 
 # HANDOFF VALIDATION: one row per family/name and one origin year per family.
@@ -335,14 +335,6 @@ def load_step0_applicants():
     metadata = STEP0_DIR / "sector_family_applicant_sectors.csv"
     if not metadata.is_file() or hashlib.sha256(metadata.read_bytes()).hexdigest() != manifest["metadata_sha256"]:
         raise ValueError("Step 0 applicant-sector metadata changed: rerun Step 0.")
-    # The integrated Step 0 supplies country/type, mapped IDs and a name crosswalk.
-    required_context = {"applicant_info.csv", "applicant_psn_ids.csv", "name_normalisation_audit.csv"}
-    if not required_context.issubset(manifest.get("context_sha256", {})):
-        raise ValueError("Run the integrated Step 0 extraction and cleaning before landscape.py.")
-    for filename, expected in manifest["context_sha256"].items():
-        context_path = STEP0_DIR / filename
-        if not context_path.is_file() or hashlib.sha256(context_path.read_bytes()).hexdigest() != expected:
-            raise ValueError("Step 0 context changed after export: " + filename)
     data = pd.read_csv(path).rename(columns={"family_id": "docdb_family_id", "year": "earliest_filing_year",
                                            "applicant": "clean_name", "share": "fractional_credit"})
     validate_family_applicants(data)
@@ -746,6 +738,17 @@ def company_type_flags(labels):
 
 
 def screen_players(dynamics, rta, growth, applicants, cpc, metadata):
+    """The firms scored in Steps 3-4: two lists fixed before any score, one per axis of the Magic Quadrant.
+
+    Eligible: a recorded COMPANY name, with at least min_screen_recent_families families in the recent
+    period, filing in at least min_recent_active_years of its years and in its last three years.
+    List 1, present weight (tutorial 40, 3.2): the screen_top_n eligible firms with the most families in
+    the Step 3 window, with at least screen_min_window_families of them (the tutorial's MIN_FAMILIES).
+    List 2, emerging players (kickoff, Step 2): the screen_top_n eligible firms with the largest gain in
+    sector share between the past and the recent period, specialised (RTA >= 1, supported base) in at
+    least one subfield that grows faster than the sector.
+    The client is never on a list: it is added once, as the benchmark. Ties are broken by name.
+    """
     result = dynamics.copy()
     labels = metadata.copy().fillna("")
     labels["psn_sector"] = labels.psn_sector.str.upper().str.strip()
@@ -754,8 +757,6 @@ def screen_players(dynamics, rta, growth, applicants, cpc, metadata):
     flags = company_type_flags(result.recorded_type)
     for column in flags:
         result[column] = flags[column]
-    result["country"] = "not available in shared handoff; review required"
-    result["identity_review_required"] = True
     hot = set(growth.loc[growth.trajectory.eq("faster_than_sector"), "cpc_subgroup"])
     eligible_rta = rta[rta.cpc_subgroup.isin(hot) & rta.sufficient_base & rta.RTA.ge(1)]
     if eligible_rta.empty:
@@ -771,20 +772,46 @@ def screen_players(dynamics, rta, growth, applicants, cpc, metadata):
     result["families_in_growing_subfields"] = result.clean_name.map(exposure).fillna(0).astype(int)
     result["growing_subfield_exposure_pct"] = (100 * result.families_in_growing_subfields /
                                                result.families_recent.replace(0, np.nan))
-    result["persistent_recent_activity"] = (result.recent_active_years.ge(STEP2_CONFIG.get("min_recent_active_years", 2)) &
-                                              result.latest_three_year_families.gt(0))
+    window = applicants[applicants.earliest_filing_year.between(*SCREEN_WINDOW)]
+    result["families_present_window"] = (result.clean_name.map(window.groupby("clean_name").docdb_family_id.nunique())
+                                         .fillna(0).astype(int))
+    result["persistent_recent_activity"] = (result.recent_active_years.ge(STEP2_CONFIG["min_recent_active_years"]) &
+                                            result.latest_three_year_families.gt(0))
     result["eligible_for_screening"] = (result.is_recorded_company & result.persistent_recent_activity &
-        result.families_recent.ge(STEP2_CONFIG.get("min_screen_recent_families", 10)))
-    result["screening_reason"] = ""
-    eligible = result[result.eligible_for_screening]
-    n = int(STEP2_CONFIG.get("screen_top_n", 15))
-    scale = eligible.nlargest(n, "fractional_credits_recent").index
-    result.loc[scale, "screening_reason"] = "recent sector scale; benchmark incumbent or active firm"
-    specialist = result.eligible_for_screening & result.specialized_growing_subfields.ne("") & result.share_change_pp.gt(0)
-    emerging = result[specialist].nlargest(n, "share_change_pp").index
-    result.loc[emerging, "screening_reason"] = "gaining sector share and specialized in a growing subfield"
+                                        result.families_recent.ge(STEP2_CONFIG["min_screen_recent_families"]))
+    candidates = result.eligible_for_screening & result.clean_name.ne(CLIENT)
+    present_pool = result[candidates & result.families_present_window.ge(STEP2_CONFIG["screen_min_window_families"])]
+    emerging_pool = result[candidates & result.specialized_growing_subfields.ne("") & result.share_change_pp.gt(0)]
+    present_order = present_pool.sort_values(["families_present_window", "clean_name"], ascending=[False, True]).index
+    emerging_order = emerging_pool.sort_values(["share_change_pp", "clean_name"], ascending=[False, True]).index
+    result["rank_present_weight"] = pd.Series(range(1, len(present_order) + 1), index=present_order)
+    result["rank_emerging"] = pd.Series(range(1, len(emerging_order) + 1), index=emerging_order)
+    n = int(STEP2_CONFIG["screen_top_n"])
+    result["in_present_list"] = result.rank_present_weight.le(n)
+    result["in_emerging_list"] = result.rank_emerging.le(n)
+    reason = np.select([result.in_present_list & result.in_emerging_list, result.in_present_list,
+                        result.in_emerging_list],
+                       [f"present weight (top {n} by {SCREEN_WINDOW[0]}-{SCREEN_WINDOW[1]} families) and emerging "
+                        f"(top {n} by share gain, specialised in a growing subfield)",
+                        f"present weight: top {n} by families in {SCREEN_WINDOW[0]}-{SCREEN_WINDOW[1]}",
+                        f"emerging: top {n} by share gain {PAST_PERIOD[0]}-{PAST_PERIOD[1]} to "
+                        f"{RECENT_PERIOD[0]}-{RECENT_PERIOD[1]}, specialised in a growing subfield"], "")
+    result["screening_reason"] = pd.Series(reason, index=result.index)
+    result.loc[result.clean_name.eq(CLIENT), "screening_reason"] = "client: scored as the benchmark, never a target"
     result["selected_for_step3_review"] = result.screening_reason.ne("")
     return result.sort_values(["selected_for_step3_review", "fractional_credits_recent"], ascending=False)
+
+
+def screening_sensitivity(screening, sizes):
+    """Which firms would be scored with a shorter or a longer list (the cut-off is fixed before scoring)."""
+    out = screening.set_index("clean_name")[["rank_present_weight", "rank_emerging", "families_present_window",
+                                             "share_change_pp"]].copy()
+    for n in sizes:
+        out[f"scored_if_top_{n}"] = out.rank_present_weight.le(n) | out.rank_emerging.le(n)
+    flags = [f"scored_if_top_{n}" for n in sizes]
+    out = out[out[flags].any(axis=1)]
+    out["first_scored_at"] = out[flags].idxmax(axis=1).str.replace("scored_if_top_", "").astype(int)
+    return out.sort_values(["first_scored_at", "rank_present_weight", "rank_emerging"]).reset_index()
 
 
 def section10_step2(applicants):
@@ -872,15 +899,10 @@ def section10_step2(applicants):
     metadata = pd.read_csv(STEP0_DIR / "sector_family_applicant_sectors.csv").fillna("")
     metadata = metadata[metadata.year.between(YEAR_MIN, LAST_COMPLETE_YEAR)]
     screening = screen_players(dynamics, rta, growth, complete, cpc, metadata)
-    integrated = {"files": []}
-    if STEP2_CONFIG.get("run_integrated_context", True):
-        screening, integrated = run_integrated_context(
-            applicants, cpc, totals, screening, ROOT, STEP0_DIR, STEP2_DIR, first_patent_ever,
-            YEAR_MIN, LAST_COMPLETE_YEAR, YEAR_MAX, WINDOW, PAST_PERIOD, RECENT_PERIOD,
-            SPLIT_YEAR, STEP2_CONFIG.get("history_batch_size", 5000))
     write_step2(screening, "q2_applicant_summary")
     shortlist = screening[screening.selected_for_step3_review]
     write_step2(shortlist, "q4_player_screening")
+    write_step2(screening_sensitivity(screening, STEP2_CONFIG["screen_sensitivity_n"]), "q4_screening_sensitivity")
 
     # Size vs relative growth separates large fields from small fast growers.
     reliable = growth[growth.growth_status.eq("comparable_base") & growth.relative_growth_index.notna()]
@@ -940,35 +962,37 @@ def section10_step2(applicants):
     # are not silently presented as results of the new methodology.
     current = ["q1_concentration_annual.csv", "q1_cr4_leaders.csv", "sector_participation_annual.csv",
                "q2_inactivity_3y.csv", "q2_applicant_summary.csv", "q3_subfield_growth.csv",
-               "q3_specialization_rta.csv", "q4_player_screening.csv", "08_concentration_annual.png",
+               "q3_specialization_rta.csv", "q4_player_screening.csv", "q4_screening_sensitivity.csv",
+               "08_concentration_annual.png",
                "10_participation.png", "11_inactivity_3y.png"]
     if not reliable.empty:
         current.append("12_subfield_growth.png")
     if len(names) and len(codes) and not rta.empty:
         current.append("13_specialization_rta.png")
-    manifest = {"method": "integrated-competition-and-screening-v3", "core_outputs": current,
-                "integrated_context": integrated,
-                "step0_legal_form_cleaning": bool(_cfg["applicants"].get("legal_form_cleaning", True)),
+    manifest = {"method": "competition-and-screening-v2", "core_outputs": current,
                 "past_period": list(PAST_PERIOD), "recent_period": list(RECENT_PERIOD),
                 "last_complete_year": LAST_COMPLETE_YEAR,
                 "thresholds": {"growth_base": MIN_GROWTH_BASE,
-                    "screen_recent_families": STEP2_CONFIG.get("min_screen_recent_families", 10),
-                    "screen_active_years": STEP2_CONFIG.get("min_recent_active_years", 2),
+                    "screen_recent_families": STEP2_CONFIG["min_screen_recent_families"],
+                    "screen_active_years": STEP2_CONFIG["min_recent_active_years"],
                     "min_coded_coverage_pct": STEP2_CONFIG.get("min_coded_coverage_pct", 50)},
+                "screen": {"top_n_per_list": int(STEP2_CONFIG["screen_top_n"]),
+                           "present_window": list(SCREEN_WINDOW),
+                           "min_window_families": int(STEP2_CONFIG["screen_min_window_families"]),
+                           "client": CLIENT, "firms_scored": int(len(shortlist)),
+                           "sensitivity_n": list(STEP2_CONFIG["screen_sensitivity_n"])},
                 "step1_source_sha256": hashlib.sha256((STEP1_DIR / "volume_per_year.csv").read_bytes()).hexdigest(),
                 "other_files_note": "Unlisted outputs can belong to an older run or an optional appendix; do not mix methods."}
     (STEP2_DIR / "step2_run_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-    (STEP2_DIR / "READING_GUIDE.md").write_text(
-        STEP2_READING_GUIDE + (INTEGRATED_READING_GUIDE if integrated["files"] else ""), encoding="utf-8")
-    print("Step 2: competition mapped;", len(shortlist), "firms selected for identity and Step 3 review.")
+    (STEP2_DIR / "READING_GUIDE.md").write_text(STEP2_READING_GUIDE, encoding="utf-8")
+    print("Step 2: competition mapped;", len(shortlist), "firms to score in Steps 3-4 (client included).")
     print("Current outputs are listed in step2_run_manifest.json; PEST runs next unless explicitly skipped.")
 
 
 STEP2_READING_GUIDE = """# Step 2: competition and screening
 
 Read the core outputs listed in step2_run_manifest.json; unlisted old files must
-not be mixed with the revised results. Step 1 code and queries are unchanged.
-Step 0 now uses the supplied team project's legal-form cleaning; regenerate all applicant results.
+not be mixed with the revised results. Applicant names come from Step 0 (src/harmonise.py).
 
 1. q1_concentration_annual: the primary view is fractional CR4 and HHI (0-1).
 Each named family contributes one total credit; full counting is a sensitivity
@@ -999,22 +1023,26 @@ not used as growth. q3_specialization_rta uses the same recent window as screeni
 RTA >1 means relative technical focus, not quality. Coverage and support flags are
 included; the heatmap leaves unsupported applicant portfolios blank.
 
-5. q4_player_screening selects recorded COMPANY names with >=10 recent families,
->=2 active recent years and activity in the last three complete years (defaults).
-It includes the 15 largest recent fractional portfolios as benchmarks and other
-up to 15 other eligible firms with the largest sector-share gains and supported
-RTA >=1 in a growing subfield. The union contains at most 30 names by default.
+5. q4_player_screening lists the firms scored in Steps 3-4, chosen by two rules fixed
+before any score (config/sector.yaml, step2); no firm is added by hand. Eligible:
+recorded COMPANY names with >=10 recent families, >=2 active recent years and
+activity in the last three complete years. Present weight: the 15 eligible firms
+with the most families in the Step 3 window (2012-2019, at least 10; tutorial 40,
+3.2). Emerging: the 15 eligible firms with the largest sector-share gains and
+supported RTA >=1 in a growing subfield. The client takes no place on either list
+and is added as the benchmark. screening_reason says why each firm is there;
+q4_screening_sensitivity shows who would be scored with lists of 10 or 20.
 These are transparent screening rules, not a present/future score or a purchase
-recommendation. Every identity requires review; related companies remain distinct
-under the supplied Step 0 group rules. Mixed metadata remains explicitly flagged.
-Countries are modal known family-country records from the integrated Step 0.
-They are not verified legal domicile. Never interpret first observation as founding.
+recommendation. Every identity requires review; related companies stay distinct
+unless src/harmonise.py merges them. Unknown/mixed types stay in the full actor table.
+Countries are not supplied by the applicant handoff and are explicitly unavailable;
+never interpret a first observation as a verified start-up or infer nationality.
 
-PEST: pest_global/pest_matrix.csv uses selected international IEA and consumer evidence,
-with deterministic extraction from hash-checked local PDFs and HTML.
-No online download or unverified source search is performed.
-The social block separates international survey questions and populations.
-Political context includes eight selected cases across major macroareas;
+PEST: pest/pest_matrix.csv uses the supplied local IEA workbook for numerical
+observations and a hash-checked official EU policy snapshot when available.
+No PDF extraction, online download or unverified source search is performed.
+The social block includes verified population survey series as well as IEA proxies.
+Political context includes reported public commitments and an EU regulation case;
 coverage is not a comprehensive account of policies in every jurisdiction.
 Current macro context does not causally explain historical patent counts.
 
@@ -1161,9 +1189,9 @@ def main():
     parser = argparse.ArgumentParser(description="Team 09 landscape: original Step 1 plus Step 2")
     parser.add_argument("--step", choices=("1", "2", "pest", "all"), default="all")
     parser.add_argument("--skip-pest", action="store_true", help="Run patent analyses without the PEST appendix.")
-    parser.add_argument("--pest-offline", action="store_true", help="Compatibility option: global PEST always reads verified local sources offline.")
-    parser.add_argument("--pest-refresh", action="store_true", help="Compatibility option: local sources are reread on every PEST run.")
-    parser.add_argument("--pest-no-pdfs", action="store_true", help="Compatibility option: no downloads; the archived local PDFs are still read.")
+    parser.add_argument("--pest-offline", action="store_true", help="Compatibility option: PEST always reads the local IEA Excel without network access.")
+    parser.add_argument("--pest-refresh", action="store_true", help="Compatibility option: the local Excel is reread on every PEST run.")
+    parser.add_argument("--pest-no-pdfs", action="store_true", help="Compatibility option: PDF downloads are never performed.")
     parser.add_argument("--pest-results", type=Path, default=None,
                         help="Existing Step 2 folder for --step pest, e.g. outputs/step2-Copy1.")
     args = parser.parse_args()
@@ -1198,9 +1226,7 @@ def main():
 
 
 # ================================================================
-# LEGACY PEST HELPERS: retained for input regression checks and older imports.
-# The active PEST entry point below delegates to global_pest.py; it does not
-# call section_pest_base or the geographically narrow legacy evidence builders.
+# PEST MARKET BLOCK: local IEA workbook and official EU policy snapshot.
 # ================================================================
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -1556,10 +1582,130 @@ def verify_external_sources():
 
 
 def section_pest(results=None, refresh=False, offline=False, download_pdfs=True):
-    """Build the focused international PEST from verified local sources."""
-    from global_pest import run_global_pest
-    workbook = ROOT / STEP2_CONFIG.get("iea_workbook", "data/external/EV data by country 2026.xlsx")
-    return run_global_pest(ROOT, results=results or STEP2_DIR, workbook=workbook)
+    """Integrate local market, finance, electricity and social evidence only."""
+    source_manifest = verify_external_sources()
+    # The original market/technology calculations remain in one place.
+    result = section_pest_base(results=results, refresh=False, offline=True, download_pdfs=False)
+    destination = Path(results) if results is not None else STEP2_DIR
+    output = destination / "pest"
+    finance_path = ROOT / STEP2_CONFIG["spending_json"]
+    euro_path = ROOT / STEP2_CONFIG["electricity_workbook"]
+    social_path = ROOT / STEP2_CONFIG["social_csv"]
+    finance, countries = read_spending_tracker(finance_path, ROOT / STEP2_CONFIG["spending_categories"])
+    electricity = read_eurostat_prices(euro_path)
+    social = read_social_evidence(social_path)
+    finance.to_csv(output / "policy_allocations.csv", index=False)
+    countries.to_csv(output / "public_support_by_country.csv", index=False)
+    electricity.to_csv(output / "electricity_prices_all.csv", index=False)
+    social.to_csv(output / "social_time_series.csv", index=False)
+    # Choose one explicit price definition. Other bands remain in the full
+    # table for sensitivity checks; no band is asserted to represent all CPOs.
+    price = electricity[electricity.currency.eq("Euro") &
+        electricity.tax.eq(STEP2_CONFIG["electricity_tax"]) & electricity.band.eq(STEP2_CONFIG["electricity_band"]) &
+        electricity.geography.isin(STEP2_CONFIG["electricity_geographies"])].copy()
+    if price.empty:
+        raise ValueError("Configured Eurostat comparison has no observations.")
+    price.to_csv(output / "electricity_prices_selected.csv", index=False)
+    additions = []
+    registry = result["sources"]
+    def register(identifier, path, url, description, vintage):
+        registry.append({"source_id": identifier,"file":str(path.relative_to(ROOT)),
+            "sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"source_url":url,
+            "status":"local_verified_source","description":description,"vintage":vintage,
+            "network_access":False,"pdf_extraction":False})
+    register("IEA_SPENDING",finance_path,"https://www.iea.org/data-and-statistics/data-tools/government-energy-spending-tracker-policy-database",
+             "Government commitments in the original visualization dataset", "Website update 2024-09-26; downloaded 2026-11-25")
+    register("EUROSTAT_NRG_PC_205",euro_path,"https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table?lang=en",
+             "Non-household electricity prices by semester, consumption, currency and tax", "2021-S2 to 2026-S1; updated 2026-10-19")
+    register("SOCIAL_SURVEYS",social_path,"See row-level source_url and PDF page in social_time_series.csv",
+             "Verified transcription of DfT/Ipsos and Pew published figures", "England 2021-2023; USA 2021-2026")
+    def evidence(identifier,pillar,factor,geography,indicator,period,value,unit,source,table,interpretation,**extra):
+        additions.append({"factor_id":identifier,"pillar":pillar,"factor":factor,"geographic_scope":geography,
+            "indicator":indicator,"observation_period":period,"value":value,"unit":unit,
+            "source_id":source,"evidence_table":table,"evidence_status":"verified_source_requires_interpretation",
+            "analyst_interpretation":interpretation,"review_status":"requires_review",**extra})
+    for _,row in countries[countries.charging_record_available].head(10).iterrows():
+        evidence("P_FIN_"+row.country,"Political","Reported public support for charging",row.country,
+            "reported charging allocation commitments","Tracker snapshot: page update 2024-09-26",row.charging_usd_bn,
+            "billion USD","IEA_SPENDING","public_support_by_country.csv",
+            "Programme commitments do not measure annual cash spending; missing records are not evidence of no support.")
+    for geography,group in price.groupby("geography"):
+        known=group[group.price.notna()].sort_values(["year","semester"])
+        if known.empty:
+            continue
+        row=known.iloc[-1]
+        evidence("E_PRICE_"+geography,"Economic","Electricity input-cost context",geography,
+            "non-household electricity price",row.period,row.price,"EUR/kWh","EUROSTAT_NRG_PC_205",
+            "electricity_prices_selected.csv","Average customer-band price, not a CPO-specific tariff, retail charging price or profitability estimate.",
+            consumption_band=row.consumption_band,tax_definition=row.tax,source_flag=row.flag)
+    for identifier,group in social.groupby("series_id"):
+        ordered=group.sort_values("period");first=ordered.iloc[0];last=ordered.iloc[-1]
+        evidence("S_"+identifier,"Social",last.indicator,last.geography,last.series_id,last.period,last.value_pct,
+            "percent of stated survey population","SOCIAL_SURVEYS","social_time_series.csv",
+            "Published perceptions or intentions, not measured availability or actual purchases; no new significance test.",
+            baseline_period=first.period,baseline_value=first.value_pct,change_pp=last.value_pct-first.value_pct,
+            population=last.population,comparability_group=last.comparability_group,
+            source_url=last.source_url,pdf_page_1based=last.pdf_page_1based)
+    # All chart datasets are exported before plotting so figures are auditable.
+    charts=[]
+    known=countries[countries.charging_record_available].nlargest(12,"charging_usd_bn").sort_values("charging_usd_bn")
+    if not known.empty:
+        fig,ax=plt.subplots(figsize=(11,6));ax.barh(known.country,known.charging_usd_bn)
+        ax.set(title="Charging support recorded in the IEA tracker",xlabel="reported government commitments (billion USD)")
+        fig.text(.01,.01,"Source page update: Sep 2024. Not annual payments; programme coverage differs across countries.",fontsize=8)
+        fig.tight_layout(rect=(0,.05,1,1));fig.savefig(output / "pest_05_public_support.png",dpi=180);plt.close(fig)
+        charts.append("pest_05_public_support.png")
+    fig,ax=plt.subplots(figsize=(11,5))
+    for geography,group in price.groupby("geography"):
+        group=group.sort_values(["year","semester"])
+        ax.plot(group.year+(group.semester-1)/2,group.price,marker="o",ms=3,label=geography)
+    ax.set(title="Non-household electricity prices: a common definition",xlabel="year (half-year observations)",ylabel="EUR/kWh")
+    ax.legend();ax.grid(alpha=.2)
+    fig.text(.01,.01,STEP2_CONFIG["electricity_band"]+"; "+STEP2_CONFIG["electricity_tax"]+". Source flags retained in CSV.",fontsize=8)
+    fig.tight_layout(rect=(0,.05,1,1));fig.savefig(output / "pest_06_electricity_prices.png",dpi=180);plt.close(fig)
+    charts.append("pest_06_electricity_prices.png")
+    fig,axes=plt.subplots(1,2,figsize=(14,5))
+    us=social[social.series_id.eq("US_EV_CONSIDER")].sort_values("period")
+    axes[0].plot(us.year,us.value_pct,marker="o");axes[0].set(title="USA: stated EV purchase consideration",xlabel="survey year",ylabel="all US adults (%)",ylim=(0,100))
+    for code,label in [("EN_LOCAL_SEEN","Point noticed locally"),("EN_NEAR_POINT","Nearest point reportedly within a mile")]:
+        group=social[social.series_id.eq(code)].sort_values("period")
+        axes[1].plot(group.year,group.value_pct,marker="o",label=label)
+    axes[1].set(title="England: reported visibility and proximity",xlabel="December survey year",ylabel="England residents aged 16+ (%)",ylim=(0,100))
+    axes[1].legend(fontsize=8)
+    for ax in axes:ax.grid(alpha=.2)
+    fig.text(.01,.01,"Separate surveys/populations; no global aggregate. DfT methodology break prevents a post-2023 continuation here.",fontsize=8)
+    fig.tight_layout(rect=(0,.05,1,1));fig.savefig(output / "pest_07_social_trends.png",dpi=180);plt.close(fig)
+    charts.append("pest_07_social_trends.png")
+    matrix=pd.concat([result["matrix"],pd.DataFrame(additions)],ignore_index=True,sort=False)
+    matrix.to_csv(output / "pest_matrix.csv",index=False)
+    pd.DataFrame(registry).to_csv(output / "pest_sources.csv",index=False)
+    macro=result["evidence"].copy();macro["source_id"]="IEA_LOCAL_2026"
+    survey=social.copy();survey["source_id"]="SOCIAL_SURVEYS"
+    prices=price.copy();prices["source_id"]="EUROSTAT_NRG_PC_205"
+    support=countries.copy();support["source_id"]="IEA_SPENDING"
+    pd.concat([macro,survey,prices,support],ignore_index=True,sort=False).to_csv(output / "pest_evidence.csv",index=False)
+    manifest_path=output / "pest_run_manifest.json"
+    manifest=json.loads(manifest_path.read_text(encoding="utf-8"))
+    manifest.update(method="local_multisource_pest_v2",sources=registry,
+        additional_figures=charts,verified_source_files=source_manifest["files"],
+        electricity_definition={"band":STEP2_CONFIG["electricity_band"],"tax":STEP2_CONFIG["electricity_tax"],"currency":"EUR"},
+        limitations=["Policy commitments are not annual payments and source status is not revalidated for 2026.",
+            "Electricity is a general non-household band, not a charging-operator tariff.",
+            "Social survey populations and elicitation differ; no interpolation or global pooling.",
+            "Sources have different observation periods and must not be interpreted as causal patent-growth explanations."])
+    manifest["rules"]=[rule for rule in manifest.get("rules",[]) if "Social" not in rule and "social" not in rule and "uploaded Excel" not in rule]
+    manifest_path.write_text(json.dumps(manifest,indent=2),encoding="utf-8")
+    (output / "READING_GUIDE.md").write_text(
+        "# Integrated PEST evidence\n\n"
+        "All inputs are local and checked against data/external_sources_manifest.json. No web access or PDF parsing is required.\n\n"
+        "Political: the official EC AFIR snapshot documents an EU regulation case. IEA tracker policy allocations and country summaries describe reported government commitments, not annual payments. The tracker page was updated in September 2024; downloading it in 2026 does not refresh policy status. Missing charging records do not mean zero support. Policy IDs, parent references and original source rows are retained for overlap review.\n\n"
+        "Economic: IEA EV demand indicators and Eurostat non-household electricity prices provide demand and input-cost context. The selected common definition is EUR/kWh, band IC (500-1999 MWh annually), excluding VAT and other recoverable taxes and levies. This is not an operator-specific tariff, a retail charging price or a profit measure. All seven bands, tax treatments, currencies, missing values and source flags are retained in electricity_prices_all.csv.\n\n"
+        "Social: social_time_series.csv contains 42 published survey observations, with population, survey period, question, report URL and page. USA purchase consideration covers 2021-2026; England visibility, proximity and concerns cover 2021-2023. These populations and questions must not be pooled. June and December 2021 baselines differ by question. Later England waves are excluded because of a methodology break. Changes are percentage points; no significance test or interpolation is added. IEA adoption and infrastructure ratios remain explicitly labelled proxies.\n\n"
+        "Technological: IEA public charger power mix and estimated capacity per EV describe deployment, not patent quality or measured utilization. Historical observations and scenario projections are separate. EV totals are not added to BEV/PHEV components, nor regions to countries.\n\n"
+        "Use pest_matrix.csv for the latest dated observations and limitations, the source-specific CSVs for full time series, and pest_run_manifest.json for provenance. The seven figures use exported data. Source dates differ and cannot establish causal explanations of patent trends. PATSTAT incomplete years are independent of the observation windows of these external sources. Original report links and checksums accompany the verified social transcription; PDFs are not runtime inputs.\n",
+        encoding="utf-8")
+    print("Integrated PEST: financing, electricity prices and social time series saved locally.")
+    return {"matrix":matrix,"evidence":social,"sources":registry,"all_factors_matched":False}
 
 
 if __name__ == "__main__":

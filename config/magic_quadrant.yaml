@@ -1,0 +1,35 @@
+# Team 09 · EV Charging Systems · client: Toyota
+# Step 5 · Magic Quadrant: present score (Step 3, vertical) against future score (Step 4, horizontal).
+# Every value below is a DESIGN DECISION, justified in docs/step5_method_notes.md.
+# Change a value here, then rerun:  python src/06_magic_quadrant.py
+
+magic_quadrant:
+
+  # ------------------------------------------------------------ inputs (made by Steps 3 and 4)
+  present_file: outputs/step3/present_score.csv              # column "score"
+  present_alternatives_file: outputs/step3/robustness_ranks.csv   # ranks under Step 3's alternative weightings
+  future_file: outputs/step4/future_score.csv                # columns "future_score" (official) and "future_score_recipe"
+  future_alternative_file: outputs/step4/fairness/fairness_compare.csv   # "future_score_alternative" (same-year rule)
+  gaps_file: outputs/step4/client_gaps.csv                   # what each firm brings where Toyota is thin (for Step 6)
+
+  # ------------------------------------------------------------ drawing
+  client: TOYOTA MOTOR      # drawn as a star for reference; the lines are the medians of the candidates only.
+                            # Firms without a present score (Step 3) are drawn in a strip below the quadrant
+  bubble: newest_families   # bubble area = the firm's inventions first filed in 2020-2022 (Step 4)
+
+  # ------------------------------------------------------------ stability of each firm's group
+  # Every firm is placed again under each pair (Step 3 alternative ranking × Step 4 version: official,
+  # recipe, same-year rule). Below this share of pairs in its official group, a firm is "borderline"
+  # and drawn as a hollow bubble.
+  stable_share: 0.75
+
+  # ------------------------------------------------------------ buy or partner (tutorial 50, section 3)
+  # A firm Toyota could realistically buy or take a stake in (small or mid-sized, not state-owned), checked on
+  # the web (sources in docs/step5_method_notes.md). Every name must be a firm of the Step 2 screen.
+  # All the others are partner-only: carmakers (Ford, Hyundai, Kia, Honda, Nissan, Renault,
+  # Volkswagen, Mercedes-Benz, BMW, Stellantis, BYD, Geely, NIO, Rivian, and the state-owned Dongfeng and FAW),
+  # state-owned grids (State Grid, China Southern Power Grid) and large listed or foundation-owned suppliers
+  # (Bosch, Siemens, Panasonic, Mahle, CATL, Huawei, Sungrow).
+  acquirable:
+    - AULTON                                # private battery-swap specialist (incl. Shanghai Dianba); HK IPO filed 2026; Toyota Tsusho among investors
+    - BOZHON PRECISION INDUSTRY TECHNOLOGY  # listed (STAR 688097) swap-station equipment maker, mid-sized

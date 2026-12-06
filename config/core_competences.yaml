@@ -1,0 +1,79 @@
+# Team 09 · EV Charging Systems · client: Toyota
+# Step 6 · Core competences of the recommended firm (kickoff, Deck Step 6: breadth, customer value,
+# hard to imitate). Choices justified in docs/step6_method_notes.md.
+# Run:  python src/07_core_competences.py   (no database: reuses the Step 3 and Step 4 caches)
+
+core_competences:
+  # Read from the Step 5 quadrant (outputs/step5/magic_quadrant.csv):
+  pick: STATE GRID (CN)     # main pick: the Visionary with the highest future score (partner-only: state-owned).
+                            # Borderline: Visionary in 69% of the quadrant versions, Leader in the others
+  second: AULTON            # second move: the only firm Toyota could buy that is a Leader, Challenger or Visionary
+                            # (Challenger in 92% of the versions); includes Shanghai Dianba
+  client: TOYOTA MOTOR
+
+  recent_years: [2015, 2022]      # specialisation and breadth: the last 8 complete years
+  halves: [[2015, 2018], [2019, 2022]]   # persistence: specialised (RTA > 1) in both halves?
+  outcome_years: [2008, 2020]     # citation centrality: families whose 3-year citation window is complete
+  active_years: [2010, 2022]      # persistence of filing: years with at least one family
+  min_families: 5                 # RTA left blank below this many families in a subfield (noise)
+
+  # Application domains: CPC subclasses outside the charging codes, in plain words
+  domains:
+    H02J: power grids and battery charging circuits
+    H01M: batteries and cells
+    G06Q: business methods (billing, operations)
+    G06N: artificial intelligence
+    G06F: computing
+    H04L: data networks
+    B60L: electric vehicle propulsion and charging
+    B60K: vehicle drive arrangements
+    B60S: vehicle servicing (incl. battery exchange stations)
+    Y02T: climate tag, transport
+    Y02E: climate tag, energy
+    Y04S: smart grids tag
+
+  # Plain names of the Step 2 subfields (CPC titles shortened from the official scheme, uspto.gov CPC B60L)
+  labels:
+    B60L53/00: charging of EVs, general
+    B60L53/10: energy transfer station to vehicle
+    B60L53/11: DC charging controlled by the station
+    B60L53/12: inductive (wireless) charging
+    B60L53/122: wireless, primary-coil drive circuits
+    B60L53/124: wireless, foreign-object detection
+    B60L53/126: wireless, vehicle-station pairing
+    B60L53/14: conductive (plug) charging
+    B60L53/16: connectors
+    B60L53/18: charging cables
+    B60L53/20: converters located in the vehicle
+    B60L53/22: charging converter construction
+    B60L53/24: charging via the propulsion converter
+    B60L53/30: charging station construction
+    B60L53/302: cooling of charging equipment
+    B60L53/305: station communication interfaces
+    B60L53/31: charging columns
+    B60L53/32: charging at short stops along the route
+    B60L53/34: plug-like devices for inductive charging
+    B60L53/35: automatic positioning of charger and vehicle
+    B60L53/36: positioning the vehicle
+    B60L53/37: optical positioning
+    B60L53/38: positioning for inductive charging
+    B60L53/39: position-activated primary coils
+    B60L53/50: stations with storage or generation
+    B60L53/51: solar-powered stations
+    B60L53/52: wind-powered stations
+    B60L53/53: stations with batteries
+    B60L53/54: fuel-cell stations
+    B60L53/55: stations with capacitors
+    B60L53/56: stations with mechanical storage (flywheels)
+    B60L53/57: off-grid stations
+    B60L53/60: monitoring and control of stations
+    B60L53/62: control by charging parameters
+    B60L53/63: control by grid capacity
+    B60L53/64: energy-cost optimisation
+    B60L53/65: vehicle or battery identification
+    B60L53/66: data exchange station-vehicle
+    B60L53/665: metering, billing and payment
+    B60L53/67: controlling several stations
+    B60L53/68: remote monitoring and control
+    B60L53/80: battery swapping
+    B60L55/00: vehicle-to-grid (V2G)

@@ -5,7 +5,6 @@ queries, run through the PATSTAT client on TIP. Importing this module opens the
 connection to the database named in config/sector.yaml (TEST or PROD).
 """
 from dataclasses import dataclass
-import pandas as pd
 
 from sqlalchemy import and_, case, distinct, func, or_
 
@@ -373,11 +372,9 @@ def applicants_by_family():
                 fam.sq.c.year,
                 TLS206_PERSON.person_id,
                 TLS206_PERSON.person_name,
-                TLS206_PERSON.psn_id,
                 TLS206_PERSON.psn_name,
                 TLS206_PERSON.psn_sector,
                 TLS206_PERSON.han_name,
-                func.trim(TLS206_PERSON.person_ctry_code).label("ctry"),
             ).distinct(),
             fam,
         )
@@ -416,29 +413,3 @@ def comparison_family_counts(prefixes):
                .join(benchmark, main.c.unit_id == benchmark.c.unit_id)
                .filter(main.c.year <= LAST_COMPLETE_YEAR))
     return patstat.df(q), int(overlap.scalar())
-
-
-def first_patent_ever(psn_ids, chunk=5000):
-    """First observed PI patent-family year, in ANY field, of each PATSTAT standardised name (psn_id).
-
-    This is the first observed PI family year for mapped standardized names,
-    not a verified founding date. PSN coverage is reported downstream.
-    """
-    psn_ids = sorted({int(i) for i in psn_ids if int(i) > 0})
-    if not psn_ids:
-        return pd.DataFrame(columns=["psn_id", "first_patent_year"])
-    parts = []
-    for start in range(0, len(psn_ids), chunk):
-        q = (
-            db.query(TLS206_PERSON.psn_id, func.min(TLS201_APPLN.earliest_filing_year).label("first_patent_year"))
-            .join(TLS207_PERS_APPLN, TLS207_PERS_APPLN.person_id == TLS206_PERSON.person_id)
-            .join(TLS201_APPLN, TLS201_APPLN.appln_id == TLS207_PERS_APPLN.appln_id)
-            .filter(TLS206_PERSON.psn_id.in_(psn_ids[start:start + chunk]),
-                    TLS207_PERS_APPLN.applt_seq_nr > 0,
-                    TLS201_APPLN.ipr_type == IPR_TYPE,
-                    TLS201_APPLN.earliest_filing_year.between(1800, YEAR_MAX))   # drops the 9999 placeholders
-            .group_by(TLS206_PERSON.psn_id)
-        )
-        parts.append(patstat.df(q))
-        print(f"  first patents: {min(start + chunk, len(psn_ids)):,} of {len(psn_ids):,} names")
-    return pd.concat(parts, ignore_index=True)

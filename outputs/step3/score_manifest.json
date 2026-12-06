@@ -1,0 +1,106 @@
+{
+  "created_utc": "2026-12-05T17:54:24.580434+00:00",
+  "window": [
+    2012,
+    2019
+  ],
+  "firms_screened": [
+    "STATE GRID (CN)",
+    "TOYOTA MOTOR",
+    "VOLKSWAGEN GROUP",
+    "AULTON",
+    "HONDA MOTOR",
+    "MERCEDES-BENZ GROUP",
+    "BYD",
+    "FORD MOTOR",
+    "HYUNDAI MOTOR",
+    "KIA",
+    "BMW",
+    "ROBERT BOSCH",
+    "GEELY",
+    "CHINA SOUTHERN POWER GRID",
+    "STELLANTIS",
+    "HUAWEI",
+    "CATL",
+    "DONGFENG MOTOR",
+    "PANASONIC",
+    "NIO",
+    "BOZHON PRECISION INDUSTRY TECHNOLOGY",
+    "SIEMENS",
+    "MAHLE INTERNATIONAL",
+    "CHINA FAW",
+    "RIVIAN",
+    "RENAULT",
+    "SUNGROW POWER SUPPLY",
+    "NISSAN MOTOR"
+  ],
+  "firms_scored": [
+    "STATE GRID (CN)",
+    "TOYOTA MOTOR",
+    "VOLKSWAGEN GROUP",
+    "AULTON",
+    "HONDA MOTOR",
+    "MERCEDES-BENZ GROUP",
+    "BYD",
+    "FORD MOTOR",
+    "HYUNDAI MOTOR",
+    "KIA",
+    "BMW",
+    "ROBERT BOSCH",
+    "GEELY",
+    "CHINA SOUTHERN POWER GRID",
+    "STELLANTIS",
+    "HUAWEI",
+    "CATL",
+    "DONGFENG MOTOR",
+    "PANASONIC",
+    "NIO",
+    "BOZHON PRECISION INDUSTRY TECHNOLOGY",
+    "SIEMENS",
+    "MAHLE INTERNATIONAL",
+    "RENAULT",
+    "NISSAN MOTOR"
+  ],
+  "not_scored_too_few_families": [
+    "CHINA FAW",
+    "RIVIAN",
+    "SUNGROW POWER SUPPLY"
+  ],
+  "client": "TOYOTA MOTOR",
+  "method": "rrf",
+  "rrf_c": 25,
+  "weights": {
+    "influence": 0.3,
+    "globalization": 0.3,
+    "volume": 0.2,
+    "success": 0.2
+  },
+  "citation_window": 3,
+  "last_citation_year": 2023,
+  "success": "success_rel",
+  "success_rule": "DE application ignored when the family has an EP application",
+  "min_families": 10,
+  "small_portfolio_k": 10.0,
+  "shared_portfolios": {
+    "KIA": "HYUNDAI MOTOR"
+  },
+  "cpc_subclass_year_check": true,
+  "reference_pool_companies": 267,
+  "families_in_window": 24505,
+  "extract": {
+    "created_utc": "2026-12-03T13:31:25.690739+00:00",
+    "environment": "PROD",
+    "rows": {
+      "families": 54124,
+      "members": 114423,
+      "citations": 486796,
+      "cpc": 193724
+    }
+  },
+  "config_sha256": "11a5abdd90a92387c5a246ee9b506b9b54f2492b31b1ab70e242cf06d3495b55",
+  "always_top5_across_weightings": [
+    "TOYOTA MOTOR",
+    "KIA",
+    "HONDA MOTOR"
+  ]
+}

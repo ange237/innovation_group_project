@@ -13,12 +13,10 @@ from datetime import date
 
 import pandas as pd
 
-from settings import (ROOT, ENV, STEP0_DIR, TOP_APPLICANTS, USE_BUSINESS_GROUPS,
-                      LEGAL_FORM_CLEANING, GOLD_STANDARD_FILE, LAST_COMPLETE_YEAR)
+from settings import ROOT, ENV, STEP0_DIR, TOP_APPLICANTS, USE_BUSINESS_GROUPS
 
 from harmonise import (
     family_applicants, harmonise, joint_ventures_found, merge_report, name_version_comparison, top_applicants,
-    applicant_info, applicant_psn_ids, evaluate_on_gold,
 )
 from helpers import save_table
 
@@ -38,8 +36,7 @@ def main():
     raw = pd.read_pickle(raw_path)
     # ------------------------------------------------------------ 3. applicant names
     print("\n=== 3. Applicant name harmonisation ===")
-    harmonised = harmonise(raw, use_business_groups=USE_BUSINESS_GROUPS,
-                           legal_forms=LEGAL_FORM_CLEANING)
+    harmonised = harmonise(raw, use_business_groups=USE_BUSINESS_GROUPS)
     print(f"{len(harmonised):,} family-applicant rows, {harmonised['family_id'].nunique():,} families "
           f"| business groups merged: {USE_BUSINESS_GROUPS}")
 
@@ -63,30 +60,13 @@ def main():
     # Keep applicant-sector metadata from the same extraction for collaboration analysis.
     metadata_path = STEP0_DIR / "sector_family_applicant_sectors.csv"
     harmonised[["family_id", "year", "applicant", "psn_sector"]].drop_duplicates().to_csv(metadata_path, index=False)
-    # Country/type summaries use complete years, while all mapped PSN IDs
-    # remain available for the all-field patent-history lookup.
-    info_path = STEP0_DIR / "applicant_info.csv"
-    ids_path = STEP0_DIR / "applicant_psn_ids.csv"
-    audit_path = STEP0_DIR / "name_normalisation_audit.csv"
-    info = applicant_info(harmonised[harmonised.year.le(LAST_COMPLETE_YEAR)])
-    info.to_csv(info_path)
-    applicant_psn_ids(harmonised).to_csv(ids_path,index=False)
-    harmonised[["person_name","psn_name","applicant"]].drop_duplicates().to_csv(audit_path,index=False)
-    if GOLD_STANDARD_FILE.is_file():
-        gold_check = evaluate_on_gold(pd.read_csv(GOLD_STANDARD_FILE))
-        gold_check.to_csv(STEP0_DIR / "harmonisation_gold_standard.csv")
-        print("Gold-standard check:\n",gold_check.round(3).to_string())
-    else:
-        print("Optional gold-standard CSV not supplied; no measured precision/recall claim is generated.")
     manifest = {"metadata_sha256": hashlib.sha256(metadata_path.read_bytes()).hexdigest(), "environment": ENV, "python": sys.version,
                 "source_sha256": {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in source_files},
-                "applicants_sha256": hashlib.sha256(handoff.read_bytes()).hexdigest(),
-                "legal_form_cleaning": LEGAL_FORM_CLEANING,
-                "context_sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
-                                  for p in [info_path,ids_path,audit_path]}}
+                "applicants_sha256": hashlib.sha256(handoff.read_bytes()).hexdigest()}
     (STEP0_DIR / "handoff_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     # Capture versions on the machine that actually runs the pipeline (TIP), never the author's laptop.
-    packages = ["epo-tipdata", "pandas", "numpy", "matplotlib", "SQLAlchemy", "PyYAML", "openpyxl", "scipy"]
+    packages = ["epo-tipdata", "pandas", "numpy", "matplotlib", "SQLAlchemy", "PyYAML", "openpyxl", "scipy",
+                "scikit-learn", "xgboost"]
     installed = []
     for package in packages:
         try:
@@ -95,7 +75,7 @@ def main():
             print(f"Version metadata unavailable for {package}; check TIP with pip show.")
     (ROOT / "requirements-tip.txt").write_text("# Captured on the pipeline runtime\n" + "\n".join(installed) + "\n", encoding="utf-8")
 
-    top = top_applicants(harmonised, TOP_APPLICANTS).drop(columns="type").join(info)
+    top = top_applicants(harmonised, TOP_APPLICANTS)
     print(top.round(1).to_string())
     save_table(top, STEP0_DIR / f"applicants_top{TOP_APPLICANTS}.csv")
 

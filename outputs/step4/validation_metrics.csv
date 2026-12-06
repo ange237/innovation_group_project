@@ -1,0 +1,10 @@
+,kind,average_precision,roc_auc,precision_at_426,recall_at_426,lift
+Boosted trees,model,0.302,0.6678,0.3826,0.2215,1.7494
+Random forest,model,0.2962,0.6686,0.3568,0.2065,1.7159
+Recipe (weights learned on the earlier years),recipe,0.2792,0.64,0.3216,0.1861,1.6174
+Logistic regression,model,0.2782,0.6433,0.3333,0.1929,1.6116
+SVM,model,0.2606,0.6517,0.3005,0.1739,1.5095
+Baseline: countries at first publication,baseline,0.2493,0.6257,0.2911,0.1685,1.444
+Baseline: originality alone,baseline,0.2144,0.5754,0.2394,0.1386,1.242
+Baseline: winner rate of the first office,baseline,0.1862,0.5318,0.1854,0.1073,1.0786
+Random ranking,random,0.1726,0.5,0.1726,0.0999,1.0

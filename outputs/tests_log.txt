@@ -1,0 +1,104 @@
+python -m unittest discover -s tests -v   (5 Dec 2026; Python 3.13, SQLite 3.53.1, scikit-learn 1.7.1, pandas 2.3.1)
+
+test_breadth_centrality_persistence (test_core_competences.CompetenceTests.test_breadth_centrality_persistence) ... ok
+test_persistent_strengths_need_both_halves (test_core_competences.CompetenceTests.test_persistent_strengths_need_both_halves) ... ok
+test_rta_by_hand (test_core_competences.CompetenceTests.test_rta_by_hand) ... ok
+test_profile_runs_on_cached_data (test_core_competences.EndToEndTests.test_profile_runs_on_cached_data) ... ok
+test_extract_and_score (test_future_score.EndToEndTests.test_extract_and_score) ... ok
+test_backward_citations_and_originality (test_future_score.SignalTests.test_backward_citations_and_originality) ... ok
+test_only_applications_filed_by_the_first_publication_count (test_future_score.SignalTests.test_only_applications_filed_by_the_first_publication_count) ... ok
+test_team_takes_the_largest_application_at_publication (test_future_score.SignalTests.test_team_takes_the_largest_application_at_publication) ... ok
+test_bootstrap_band_of_the_future_score (test_future_score.TargetAndScoreTests.test_bootstrap_band_of_the_future_score) ... ok
+test_choosing_a_size_free_way_of_adding_up (test_future_score.TargetAndScoreTests.test_choosing_a_size_free_way_of_adding_up) ... ok
+test_client_gaps (test_future_score.TargetAndScoreTests.test_client_gaps) ... ok
+test_firm_aggregations_and_scale (test_future_score.TargetAndScoreTests.test_firm_aggregations_and_scale) ... ok
+test_firm_level_check_uses_the_real_share_of_winners (test_future_score.TargetAndScoreTests.test_firm_level_check_uses_the_real_share_of_winners) ... ok
+test_first_office_and_quadrant_groups (test_future_score.TargetAndScoreTests.test_first_office_and_quadrant_groups) ... ok
+test_precision_and_recall_at_k (test_future_score.TargetAndScoreTests.test_precision_and_recall_at_k) ... ok
+test_recipe_weights_keep_only_signals_that_raise_the_chance (test_future_score.TargetAndScoreTests.test_recipe_weights_keep_only_signals_that_raise_the_chance) ... ok
+test_target_counts_three_years_from_priority_and_marks_winners (test_future_score.TargetAndScoreTests.test_target_counts_three_years_from_priority_and_marks_winners) ... ok
+test_breadth_ignores_indexing_codes (test_future_score.TechnologyTests.test_breadth_ignores_indexing_codes) ... ok
+test_hot_and_young_subfields_use_only_earlier_years (test_future_score.TechnologyTests.test_hot_and_young_subfields_use_only_earlier_years) ... ok
+test_new_pairs_are_first_seen_in_the_familys_own_year (test_future_score.TechnologyTests.test_new_pairs_are_first_seen_in_the_familys_own_year) ... ok
+test_counts_use_complete_years_only (test_harmonise.TestFractionalCounting.test_counts_use_complete_years_only) ... ok
+test_same_firm_counts_once_per_family (test_harmonise.TestFractionalCounting.test_same_firm_counts_once_per_family) ... ok
+test_business_groups_only_when_switched_on (test_harmonise.TestGroupRules.test_business_groups_only_when_switched_on) ... ok
+test_joint_ventures_stay_separate (test_harmonise.TestGroupRules.test_joint_ventures_stay_separate) ... ok
+test_lookalike_names_are_not_merged (test_harmonise.TestGroupRules.test_lookalike_names_are_not_merged) ... ok
+test_majority_owned_subsidiaries (test_harmonise.TestGroupRules.test_majority_owned_subsidiaries) ... ok
+test_renamed_firms_and_ip_arms (test_harmonise.TestGroupRules.test_renamed_firms_and_ip_arms) ... ok
+test_spin_offs_follow_the_business (test_harmonise.TestGroupRules.test_spin_offs_follow_the_business) ... ok
+test_dotted_legal_forms (test_harmonise.TestLegalFormCleaning.test_dotted_legal_forms) ... ok
+test_other_alphabets_are_kept (test_harmonise.TestLegalFormCleaning.test_other_alphabets_are_kept) ... ok
+test_applicant_type_and_main_country (test_harmonise.TestLegalFormsAndGold.test_applicant_type_and_main_country) ... ok
+test_gold_standard_precision_recall (test_harmonise.TestLegalFormsAndGold.test_gold_standard_precision_recall) ... ok
+test_group_rules_still_work_after_method_a (test_harmonise.TestLegalFormsAndGold.test_group_rules_still_work_after_method_a) ... ok
+test_method_a_examples_from_tutorial_11 (test_harmonise.TestLegalFormsAndGold.test_method_a_examples_from_tutorial_11) ... ok
+test_joint_ventures_stay_separate (test_harmonise.TestRulesAddedInDecember.test_joint_ventures_stay_separate) ... ok
+test_names_in_chinese (test_harmonise.TestRulesAddedInDecember.test_names_in_chinese) ... ok
+test_spellings_and_renames (test_harmonise.TestRulesAddedInDecember.test_spellings_and_renames) ... ok
+test_subsidiaries (test_harmonise.TestRulesAddedInDecember.test_subsidiaries) ... ok
+test_things_that_must_not_merge (test_harmonise.TestRulesAddedInDecember.test_things_that_must_not_merge) ... ok
+test_aulton_and_shanghai_dianba (test_harmonise.TestRulesAddedInMergedVersion.test_aulton_and_shanghai_dianba) ... ok
+test_china_southern_power_grid (test_harmonise.TestRulesAddedInMergedVersion.test_china_southern_power_grid) ... ok
+test_full_width_letters_and_east_asian_legal_forms (test_harmonise.TestRulesAddedInMergedVersion.test_full_width_letters_and_east_asian_legal_forms) ... ok
+test_other_variants (test_harmonise.TestRulesAddedInMergedVersion.test_other_variants) ... ok
+test_drops_truncated_years (test_helpers.TestCompleteYears.test_drops_truncated_years) ... ok
+test_keeps_top_n_on_complete_years_only (test_helpers.TestPoolOther.test_keeps_top_n_on_complete_years_only) ... ok
+test_last_complete_year (test_helpers.TestSettings.test_last_complete_year) ... ok
+test_every_year_sums_to_100 (test_helpers.TestShareOverTime.test_every_year_sums_to_100) ... ok
+test_columns_sum_to_100_and_other_is_last (test_helpers.TestShareTable.test_columns_sum_to_100_and_other_is_last) ... ok
+test_missing_component_is_not_zero (test_iea_local.IEADataTests.test_missing_component_is_not_zero) ... ok
+test_projection_never_enters_historical_panel (test_iea_local.IEADataTests.test_projection_never_enters_historical_panel) ... ok
+test_world_2025_uses_ev_total_once_and_disjoint_chargers (test_iea_local.IEADataTests.test_world_2025_uses_ev_total_once_and_disjoint_chargers) ... ok
+test_concentration_denominator_is_attributions (test_landscape.LandscapeIndicators.test_concentration_denominator_is_attributions) ... ok
+test_growth_zero_base_has_no_artificial_rate (test_landscape.LandscapeIndicators.test_growth_zero_base_has_no_artificial_rate) ... ok
+test_inactivity_has_no_invented_followup (test_landscape.LandscapeIndicators.test_inactivity_has_no_invented_followup) ... ok
+test_rta_denominator_includes_unowned_coded_family (test_landscape.LandscapeIndicators.test_rta_denominator_includes_unowned_coded_family) ... ok
+test_three_equal_owners_keep_one_family_credit (test_landscape.LandscapeIndicators.test_three_equal_owners_keep_one_family_credit) ... ok
+test_quadrant_on_the_real_numbers (test_magic_quadrant.EndToEndTests.test_quadrant_on_the_real_numbers) ... ok
+test_firms_without_a_present_score_are_not_placed (test_magic_quadrant.QuadrantTests.test_firms_without_a_present_score_are_not_placed) ... ok
+test_groups_at_the_medians_of_the_candidates (test_magic_quadrant.QuadrantTests.test_groups_at_the_medians_of_the_candidates) ... ok
+test_labels_do_not_overlap_when_there_is_room (test_magic_quadrant.QuadrantTests.test_labels_do_not_overlap_when_there_is_room) ... ok
+test_readings_follow_the_tutorial (test_magic_quadrant.QuadrantTests.test_readings_follow_the_tutorial) ... ok
+test_stability_counts_the_versions_that_keep_the_group (test_magic_quadrant.QuadrantTests.test_stability_counts_the_versions_that_keep_the_group) ... ok
+test_eurostat_ignores_wrong_A1_dimensions (test_pest_extended.ExtendedPESTTests.test_eurostat_ignores_wrong_A1_dimensions) ... /usr/local/lib/python3.13/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+ok
+test_mixed_company_and_unknown_are_not_dropped (test_pest_extended.ExtendedPESTTests.test_mixed_company_and_unknown_are_not_dropped) ... ok
+test_social_series_and_populations (test_pest_extended.ExtendedPESTTests.test_social_series_and_populations) ... ok
+test_tracker_total_and_absence (test_pest_extended.ExtendedPESTTests.test_tracker_total_and_absence) ... ok
+test_step1_handoff_and_complete_step2_preserve_the_step1_universe (test_pipeline.ProjectFlowTests.test_step1_handoff_and_complete_step2_preserve_the_step1_universe) ... Sector: EV Charging Systems | env: PROD | years 2000-2025 | family year: earliest_filing_year | application year: appln_filing_year | complete years up to 2022
+/usr/local/lib/python3.13/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+ok
+test_extract_and_score (test_present_score.EndToEndTests.test_extract_and_score) ... ok
+test_ep_only_success_needs_enough_applications (test_present_score.IndicatorTests.test_ep_only_success_needs_enough_applications) ... ok
+test_forward_citations_drop_self_citations_and_late_citations (test_present_score.IndicatorTests.test_forward_citations_drop_self_citations_and_late_citations) ... ok
+test_german_application_ignored_when_the_family_has_an_ep_application (test_present_score.IndicatorTests.test_german_application_ignored_when_the_family_has_an_ep_application) ... ok
+test_incomplete_citation_window_is_missing_not_zero (test_present_score.IndicatorTests.test_incomplete_citation_window_is_missing_not_zero) ... ok
+test_influence_within_cpc_subclass_and_year (test_present_score.IndicatorTests.test_influence_within_cpc_subclass_and_year) ... ok
+test_links_use_full_counting_inside_the_window (test_present_score.IndicatorTests.test_links_use_full_counting_inside_the_window) ... ok
+test_mean_method_is_100_for_the_average_firm (test_present_score.IndicatorTests.test_mean_method_is_100_for_the_average_firm) ... ok
+test_national_members_exclude_pct_requests_and_ep_translations (test_present_score.IndicatorTests.test_national_members_exclude_pct_requests_and_ep_translations) ... ok
+test_normalisation_by_priority_year (test_present_score.IndicatorTests.test_normalisation_by_priority_year) ... ok
+test_robustness_includes_every_scheme (test_present_score.IndicatorTests.test_robustness_includes_every_scheme) ... ok
+test_rrf_by_hand (test_present_score.IndicatorTests.test_rrf_by_hand) ... ok
+test_shared_portfolio_flags_kia_and_hyundai (test_present_score.IndicatorTests.test_shared_portfolio_flags_kia_and_hyundai) ... ok
+test_small_portfolios_are_pulled_toward_the_average (test_present_score.IndicatorTests.test_small_portfolios_are_pulled_toward_the_average) ... ok
+test_success_and_globalization (test_present_score.IndicatorTests.test_success_and_globalization) ... ok
+test_volume_is_a_share_of_all_window_families (test_present_score.IndicatorTests.test_volume_is_a_share_of_all_window_families) ... ok
+test_window_check_table (test_present_score.IndicatorTests.test_window_check_table) ... ok
+test_window_suggestion_stops_before_the_drop (test_present_score.IndicatorTests.test_window_suggestion_stops_before_the_drop) ... ok
+test_anna_bytes_unchanged (test_step2_revision.RevisionTests.test_anna_bytes_unchanged) ... ok
+test_empty_rta_keeps_schema (test_step2_revision.RevisionTests.test_empty_rta_keeps_schema) ... ok
+test_new_code_has_no_fabricated_rate (test_step2_revision.RevisionTests.test_new_code_has_no_fabricated_rate) ... ok
+test_relative_growth_uses_entire_sector (test_step2_revision.RevisionTests.test_relative_growth_uses_entire_sector) ... ok
+test_rta_coverage_and_unowned_sector_families (test_step2_revision.RevisionTests.test_rta_coverage_and_unowned_sector_families) ... ok
+test_screen_two_lists_and_the_client (test_step2_revision.RevisionTests.test_screen_two_lists_and_the_client) ... ok
+test_unequal_periods_and_zero_base_actor (test_step2_revision.RevisionTests.test_unequal_periods_and_zero_base_actor) ... ok
+
+----------------------------------------------------------------------
+Ran 92 tests in 27.090s
+
+OK

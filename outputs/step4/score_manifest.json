@@ -1,0 +1,187 @@
+{
+  "created_utc": "2026-12-05T17:54:46.717151+00:00",
+  "environment": "PROD",
+  "config": {
+    "firms_file": "outputs/step3/present_score.csv",
+    "client": "TOYOTA MOTOR",
+    "history_years": [
+      2000,
+      2007
+    ],
+    "train_years": [
+      2008,
+      2015
+    ],
+    "validation_years": [
+      2013,
+      2015
+    ],
+    "test_years": [
+      2016,
+      2019
+    ],
+    "newest_years": [
+      2020,
+      2022
+    ],
+    "horizon": 3,
+    "last_citation_year": 2023,
+    "top_share": 0.2,
+    "winner_comparison": "year_and_office",
+    "features": [
+      "n_inventors",
+      "n_applicants",
+      "academic",
+      "family_size_pub",
+      "pct_pub",
+      "backward_pat",
+      "backward_npl",
+      "originality",
+      "new_pair",
+      "new_pair_far",
+      "n_groups",
+      "n_subclasses",
+      "hot_subfield",
+      "young_subfield"
+    ],
+    "hot_subfields": {
+      "prefixes": [
+        "B60L53/",
+        "B60L55/"
+      ],
+      "period": 3,
+      "min_base": 10,
+      "young_within": 3
+    },
+    "svm_max_train": 15000,
+    "random_state": 0,
+    "choose": "auto",
+    "aggregation": "mean",
+    "aggregation_candidates": [
+      "mean",
+      "top_decile",
+      "top3",
+      "max"
+    ],
+    "size_free_limit": 0.5,
+    "min_test_families": 5,
+    "min_newest_families": 3,
+    "bootstrap_draws": 1000,
+    "fairness_offices": [
+      "CN",
+      "US",
+      "JP",
+      "KR",
+      "DE",
+      "EP",
+      "WO"
+    ]
+  },
+  "python": "3.10.12",
+  "scikit_learn": "1.7.2",
+  "xgboost_available": false,
+  "winner": "model",
+  "best_model": "Boosted trees",
+  "aggregation_used": "mean",
+  "chosen_on": "validation years 2013-2015",
+  "winner_comparison": "year_and_office",
+  "validation_average_precision": {
+    "Boosted trees": 0.302,
+    "Random forest": 0.2962,
+    "Recipe (weights learned on the earlier years)": 0.2792,
+    "Logistic regression": 0.2782,
+    "SVM": 0.2606,
+    "Baseline: countries at first publication": 0.2493,
+    "Baseline: originality alone": 0.2144,
+    "Baseline: winner rate of the first office": 0.1862,
+    "Random ranking": 0.1726
+  },
+  "test_average_precision": {
+    "Boosted trees": 0.285,
+    "Random forest": 0.2736,
+    "Logistic regression": 0.2721,
+    "Recipe (weights learned on the earlier years)": 0.2712,
+    "SVM": 0.2698,
+    "Baseline: countries at first publication": 0.2321,
+    "Baseline: originality alone": 0.2142,
+    "Random ranking": 0.1716,
+    "Baseline: winner rate of the first office": 0.1712
+  },
+  "test_auc_within_first_office": {
+    "CN": 0.621,
+    "DE": 0.752,
+    "KR": 0.739,
+    "US": 0.623,
+    "JP": 0.612,
+    "other": 0.742,
+    "EP": 0.687,
+    "WO": 0.615
+  },
+  "last_check_on_newest_years": {
+    "years": [
+      2020
+    ],
+    "families": 7189,
+    "base_rate": 0.1844484629294756,
+    "model_average_precision": 0.28790729994277814,
+    "recipe_average_precision": 0.26571636235027046
+  },
+  "aggregation_choice": {
+    "spearman_with_number_of_families": {
+      "mean": 0.276,
+      "top_decile": 0.237,
+      "top3": 0.474,
+      "max": 0.43
+    },
+    "spearman_with_real_success": {
+      "mean": 0.451,
+      "top_decile": 0.109,
+      "top3": -0.038,
+      "max": 0.007
+    },
+    "size_free": {
+      "mean": true,
+      "top_decile": true,
+      "top3": true,
+      "max": true
+    },
+    "used": {
+      "mean": true,
+      "top_decile": false,
+      "top3": false,
+      "max": false
+    },
+    "meaning": {
+      "mean": "average of all its new families",
+      "top_decile": "share of its new families in the sector's top 10%",
+      "top3": "average of its 3 best new families",
+      "max": "its single best new family"
+    }
+  },
+  "firm_level_spearman": {
+    "model": {
+      "number of families (baseline)": -0.075,
+      "mean": 0.451,
+      "sum": -0.024,
+      "top_decile": 0.109,
+      "max": 0.007,
+      "top3": -0.038,
+      "average countries at publication (baseline)": -0.014
+    },
+    "recipe": {
+      "number of families (baseline)": -0.075,
+      "mean": 0.212,
+      "sum": -0.051,
+      "top_decile": 0.094,
+      "max": 0.047,
+      "top3": 0.057,
+      "average countries at publication (baseline)": -0.014
+    }
+  },
+  "inputs": {
+    "step4_extract": "2026-12-03T14:31:37.006227+00:00",
+    "step3_extract": "2026-12-03T13:31:25.690739+00:00",
+    "sector_family_applicants_sha256": "f1652e30d884b0f66408b9ee2580a13ab212d70d2c04e6b761c348ec5ee06269",
+    "firms_file_sha256": "d0cd15bb22055b809581a88d371bf88afcc73f8bcd33fd40e293b4249c7a85d1"
+  }
+}

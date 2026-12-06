@@ -1,6 +1,6 @@
-# Team 09 Â· EV Charging Systems Â· client: Toyota
+# Team 09 · EV Charging Systems · client: Toyota
 # All project settings in one place. These are the values of the configuration
-# cell (section 1) of notebooks/02_step1_general_description.ipynb.
+# cell (section 1) of the course notebook tutorial_0/02_step1_general_description.ipynb.
 
 # ---------------------------------------------------------------- environment
 environment: PROD          # develop on TEST, switch to PROD for the final numbers
@@ -49,8 +49,6 @@ growth_base_years: [2000, 2010]            # 2010 is the headline base (2000 bas
 # ---------------------------------------------------------------- applicant names (Step 0 cleaning)
 applicants:
   use_business_groups: false               # false = majority-ownership rule; true = Hyundai-Kia and Toyota-Denso as one group
-  legal_form_cleaning: true
-  gold_standard_file: config/PATSTAT_500_label_datav4.csv
   top_n: 30
 
 
@@ -78,10 +76,24 @@ step2:
   iea_regions: [World, China, Europe, USA, Japan]
   run_exploratory_appendix: false
   run_additional_field_comparison: true
+  min_coded_coverage_pct: 50
+
+  # Which firms are scored in Steps 3-4 (outputs/step2/q4_player_screening.csv). Two lists, one per axis of
+  # the Magic Quadrant, fixed BEFORE any score is computed; no firm is added or removed by hand.
+  # Eligible for both lists: a COMPANY name with >= min_screen_recent_families families in recent_period,
+  # filing in >= min_recent_active_years of those years and in the last three of them.
+  #   present weight (tutorial 40, 3.2): the screen_top_n firms with the most families in the Step 3 window,
+  #     with at least screen_min_window_families of them (the tutorial's MIN_FAMILIES);
+  #   emerging (kickoff: "emerging players"): the screen_top_n firms with the largest gain in sector share from
+  #     past_period to recent_period, specialised (RTA >= 1) in a subfield that grows faster than the sector.
+  # The client takes no place on either list: it is added once, as the benchmark.
   min_screen_recent_families: 10
   min_recent_active_years: 2
-  min_coded_coverage_pct: 50
   screen_top_n: 15
+  screen_present_window: [2012, 2019]    # must equal present_score.window (Step 3 stops otherwise)
+  screen_min_window_families: 10
+  screen_sensitivity_n: [10, 15, 20]     # q4_screening_sensitivity.csv: who would be scored with other list sizes
+  client: TOYOTA MOTOR
 
   spending_json: "data/external/iea_spending/policies.json"
   spending_categories: "data/external/iea_spending/categories.json"
@@ -90,7 +102,3 @@ step2:
   electricity_tax: "Excluding VAT and other recoverable taxes and levies"
   electricity_geographies: [Germany, France, Italy, Spain, Netherlands]
   social_csv: "data/external/social/social_pest_observations.csv"
-
-  # Integrated tutorial measures supplement the detailed main analysis.
-  run_integrated_context: true
-  history_batch_size: 5000

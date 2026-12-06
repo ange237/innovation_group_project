@@ -1,0 +1,36 @@
+subfield,label,pick,second,client,pick_families,second_families,client_families
+B60L53/64,energy-cost optimisation,3.977,,2.115,111,2,69
+B60L53/63,control by grid capacity,2.667,,2.995,112,0,147
+B60L55/00,vehicle-to-grid (V2G),2.288,,3.562,94,0,171
+B60L53/60,monitoring and control of stations,1.955,0.23,1.264,225,17,170
+B60L53/52,wind-powered stations,1.632,,0.898,14,0,9
+B60L53/62,control by charging parameters,1.446,,2.375,124,4,238
+B60L53/31,charging columns,1.392,,0.197,266,3,44
+B60L53/665,"metering, billing and payment",1.257,,1.528,95,2,135
+B60L53/51,solar-powered stations,1.251,,0.835,50,0,39
+B60L53/67,controlling several stations,1.075,,2.886,44,0,138
+B60L53/66,data exchange station-vehicle,1.024,0.203,2.807,94,12,301
+B60L53/68,remote monitoring and control,1.014,,3.62,58,3,242
+B60L53/00,"charging of EVs, general",1.009,,1.419,70,3,115
+B60L53/10,energy transfer station to vehicle,0.987,,2.322,8,0,22
+B60L53/12,inductive (wireless) charging,0.954,,1.775,80,1,174
+B60L53/35,automatic positioning of charger and vehicle,0.896,0.295,0.79,33,7,34
+B60L53/53,stations with batteries,0.858,,0.902,35,4,43
+B60L53/65,vehicle or battery identification,0.839,0.303,2.79,43,10,167
+B60L53/50,stations with storage or generation,0.83,,2.333,7,1,23
+B60L53/30,charging station construction,0.788,1.489,0.401,79,96,47
+B60L53/122,"wireless, primary-coil drive circuits",0.741,,3.364,13,0,69
+B60L53/302,cooling of charging equipment,0.717,0.459,0.506,34,14,28
+B60L53/38,positioning for inductive charging,0.671,,1.254,22,0,48
+B60L53/126,"wireless, vehicle-station pairing",0.565,,3.076,11,0,70
+B60L53/16,connectors,0.529,0.149,0.768,105,19,178
+B60L53/37,optical positioning,0.481,,1.144,9,3,25
+B60L53/80,battery swapping,0.447,8.265,0.556,51,606,74
+B60L53/18,charging cables,0.444,,0.879,29,0,67
+B60L53/36,positioning the vehicle,0.412,,1.614,12,2,55
+B60L53/14,conductive (plug) charging,0.393,,1.658,44,4,217
+B60L53/11,DC charging controlled by the station,0.324,,1.546,12,0,67
+B60L53/22,charging converter construction,0.309,,1.756,14,0,93
+B60L53/20,converters located in the vehicle,0.289,,1.945,15,0,118
+B60L53/24,charging via the propulsion converter,0.213,,1.002,6,0,33
+B60L53/305,station communication interfaces,0.118,,2.329,7,1,161

@@ -1,0 +1,29 @@
+firm,present_score,newest_families,future_score_official,future_score_alternative,rank_official,rank_alternative,rank_change,group_official,group_alternative,cn_share_of_newest_pct
+TOYOTA MOTOR,89.72,653,121.75,121.18,1,4,-3,client,client,0.15
+STATE GRID (CN),64.84,970,115.41,123.43,2,1,1,Visionary,Visionary,99.79
+FORD MOTOR,82.72,208,114.34,120.67,3,6,-3,Leader,Leader,0.0
+CHINA SOUTHERN POWER GRID,58.59,213,113.97,122.38,4,2,2,Visionary,Visionary,99.53
+DONGFENG MOTOR,61.05,134,112.98,122.18,5,3,2,Visionary,Visionary,100.0
+HYUNDAI MOTOR,81.17,440,111.31,108.57,6,11,-5,Leader,Leader,1.36
+KIA,85.34,439,111.25,108.5,7,12,-5,Leader,Leader,1.37
+CHINA FAW,,95,111.17,120.82,8,5,3,future only,future only,100.0
+NISSAN MOTOR,76.9,18,110.95,100.51,9,17,-8,Leader,Challenger,0.0
+RIVIAN,,96,110.45,114.46,10,8,2,future only,future only,1.04
+SUNGROW POWER SUPPLY,,67,109.76,115.82,11,7,4,future only,future only,94.03
+PANASONIC,71.83,76,107.62,97.53,12,18,-6,Leader,Challenger,21.05
+HONDA MOTOR,84.07,277,106.87,106.67,13,14,-1,Leader,Leader,5.05
+GEELY,66.86,295,106.65,113.15,14,9,5,Visionary,Visionary,74.92
+BYD,71.98,242,106.57,110.35,15,10,5,Leader,Leader,94.63
+HUAWEI,83.8,185,106.25,106.46,16,15,1,Leader,Leader,78.92
+CATL,72.37,180,105.36,97.01,17,19,-2,Challenger,Challenger,40.56
+BOZHON PRECISION INDUSTRY TECHNOLOGY,59.56,90,100.37,106.81,18,13,5,Niche player,Visionary,97.78
+NIO,74.08,92,98.08,103.17,19,16,3,Challenger,Leader,88.04
+AULTON,73.98,499,92.15,95.4,20,20,0,Challenger,Challenger,93.59
+MAHLE INTERNATIONAL,70.53,83,85.9,78.46,21,22,-1,Niche player,Niche player,2.41
+VOLKSWAGEN GROUP,72.08,434,85.79,84.05,22,21,1,Challenger,Challenger,1.61
+RENAULT,67.99,52,85.09,76.99,23,24,-1,Niche player,Niche player,0.0
+SIEMENS,62.93,71,78.63,71.26,24,25,-1,Niche player,Niche player,0.0
+STELLANTIS,60.36,186,77.24,78.15,25,23,2,Niche player,Niche player,0.54
+ROBERT BOSCH,63.03,180,75.94,68.04,26,26,0,Niche player,Niche player,0.56
+BMW,62.38,195,70.86,65.74,27,27,0,Niche player,Niche player,5.64
+MERCEDES-BENZ GROUP,58.5,211,67.29,62.23,28,28,0,Niche player,Niche player,8.53

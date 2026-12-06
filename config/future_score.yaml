@@ -1,0 +1,74 @@
+# Team 09 · EV Charging Systems · client: Toyota
+# Step 4 · Future score of the firms scored in Step 3.
+# Every value below is a DESIGN DECISION (tutorial_5/50, sections 4-8), justified in docs/step4_method_notes.md.
+# Change a value here, then rerun:  python src/05_future_score.py score
+
+future_score:
+
+  # ------------------------------------------------------------ which firms
+  firms_file: outputs/step3/present_score.csv   # the firms of the Step 2 screen, with their present score and role
+  client: TOYOTA MOTOR      # scored and shown as a reference (marked differently), never a target
+
+  # ------------------------------------------------------------ the groups of families (tutorial 50, 6.2)
+  # By priority year. The split is by TIME: learn from the past, test on later years, score the newest.
+  history_years: [2000, 2007]   # only used as history for "new combination" and "hot subfield"
+  train_years: [2008, 2015]     # the models learn here
+  validation_years: [2013, 2015]   # the last train years: methods learned on 2008-2012 are compared here, and the
+                                   # model (and model or recipe) is CHOSEN here, never on the test years
+  test_years: [2016, 2019]      # measured once, after the choice: models, recipe and baselines (outcome known)
+  newest_years: [2020, 2022]    # the filings we score; 2022 = last complete year in our PATSTAT edition
+
+  # ------------------------------------------------------------ what a "winner" is (tutorial 50, 6.1-6.3)
+  horizon: 3                # citations from other families within 3 years of the priority year
+  last_citation_year: 2023  # same as Step 3: citing families complete up to 2023
+  top_share: 0.20           # winner = strictly above the 80th percentile of its comparison group (and >= 1 citation)
+  # Comparison group. Compared with the same year only, US-first families of 2008-2019 were winners 37% of the
+  # time and German-first 6% (citing habits of the offices, not quality; fairness/winners_by_first_office.csv).
+  # The same-year rule is kept as the robustness check ('fairness').
+  winner_comparison: year_and_office   # year_and_office (official) or year
+
+  # ------------------------------------------------------------ the signals (tutorial 50, section 4)
+  # All known on the day the family is first published (no "leakage" from the future).
+  features:
+    - n_inventors           # 4.1 team
+    - n_applicants
+    - academic
+    - family_size_pub       # 4.2 family at first publication
+    - pct_pub
+    - backward_pat          # 4.3 prior art and closeness to science
+    - backward_npl
+    - originality           # 4.4
+    - new_pair              # 4.5 new combination of technologies in the sector
+    - new_pair_far
+    - n_groups              # 4.7 breadth
+    - n_subclasses
+    - hot_subfield          # added for EV charging (kickoff: "early filing in hot subfields")
+    - young_subfield
+  hot_subfields:
+    prefixes: ["B60L53/", "B60L55/"]   # the subfields of Step 2 (full CPC codes under these)
+    period: 3               # growth of the 3 years before the priority year vs the 3 years before those
+    min_base: 10            # same rule as Step 2: a subfield needs >= 10 families in the earlier period
+    young_within: 3         # "young" subfield: first seen in the sector at most 3 years before
+
+  # ------------------------------------------------------------ models (tutorial 50, 6.5)
+  svm_max_train: 15000      # the SVM is slow on large samples: it learns on a random 15,000 families at most
+  random_state: 0
+  choose: auto              # auto = recipe or best model, whichever has the higher average precision on the
+                            # VALIDATION years; or force: model, recipe
+
+  # ------------------------------------------------------------ from patents to firms (tutorial 50, section 7)
+  # Declared BEFORE looking at the test years, as the tutorial asks ("choose the aggregation that fits the
+  # client, and say why"): Toyota wants partners or targets whose NEW inventions are good on average, and the
+  # present score already rewards size, so the future score must not. The other aggregations are reported
+  # next to it (rank_if_*), with a firm-level check on the test years (aggregation_choice.csv), not used to choose.
+  aggregation: mean
+  aggregation_candidates: [mean, top_decile, top3, max]
+  size_free_limit: 0.5      # in the check: size-free = |Spearman with the number of newest families| <= 0.5
+  min_test_families: 5      # firm-level check: firms with at least 5 families in 2016-2019
+  min_newest_families: 3    # flagged below this; a firm with no newest family gets 0
+  bootstrap_draws: 1000     # 90% band of each firm's future score, resampling its newest families
+
+  # ------------------------------------------------------------ patent offices (winner rule and fairness check)
+  # First office = office of the family's earliest application. 'python src/05_future_score.py fairness'
+  # reruns the chosen method with the OTHER winner rule and compares the two rankings.
+  fairness_offices: [CN, US, JP, KR, DE, EP, WO]   # first offices kept apart; the rest are grouped as "other"

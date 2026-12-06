@@ -1,14 +1,11 @@
-# Dependencies only: actual TIP versions cannot be inferred from another machine.
-# Step 0 writes requirements-tip.txt from the running environment metadata.
-# After running Step 0 ON TIP: cp requirements-tip.txt requirements.txt
-# The EPO PATSTAT client is supplied by TIP.
-pandas
-numpy
-matplotlib
-SQLAlchemy
-PyYAML
-openpyxl
-scipy
-
-# Read the archived global PEST reports locally; no runtime web access.
-pypdf>=5,<7
+# Versions of the TIP environment used for the run (Python 3.12).
+# The EPO PATSTAT client (epo-tipdata) is pre-installed on TIP and is not listed here.
+# 02_clean.py writes the versions actually found on TIP to requirements-tip.txt.
+pandas==2.3.1
+numpy==2.2.6
+matplotlib==3.10.3
+SQLAlchemy==2.0.41
+PyYAML==6.0.2
+openpyxl==3.1.5
+scipy==1.16.0
+scikit-learn==1.7.1

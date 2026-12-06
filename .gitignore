@@ -1,0 +1,24 @@
+# Outputs: figures and summary tables are committed; PATSTAT extracts, caches and other
+# row-level tables are not (kickoff: "do not commit bulk PATSTAT extracts"). All are regenerated
+# by the commands in README.md.
+outputs/**/cache/
+outputs/step0/raw_applicants.pkl
+outputs/step0/sector_family_applicants.csv
+outputs/step0/sector_family_applicant_sectors.csv
+outputs/step2/q2_applicant_summary.csv
+outputs/step2/q3_specialization_rta.csv
+outputs/step2/pest/electricity_prices_all.csv
+outputs/step3/family_indicators.csv
+outputs/step4/newest_families_of_the_firms.csv
+
+# Python and system files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# upload package for TIP (rebuilt from this folder)
+*.zip
+
+# previous runs kept locally, never delivered
+outputs_old/

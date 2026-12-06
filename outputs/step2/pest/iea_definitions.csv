@@ -1,0 +1,32 @@
+term,definition
+Entities,Definitions
+EV sales,"Represents an estimate of the number of new vehicles hitting the roads. Where possible, data on new vehicle registrations is used. In some cases, only data on retail sales (such as sales from a dealership) are available. New
+car sales or registrations exclude used cars. "
+EV stock,Total number of electric vehicles in operation at a given time
+Oil displacement Mbd,"Estimated reduction in oil demand from EV use, based on the fuel that would have been consumed by internal combustion engine (ICE) vehicles or hybrid electric vehicles (HEVs) to travel the same distance. For plug‑in hybrid vehicles (PHEVs), only distance driven in electric mode is included. See Annex A of the Global EV Outlook 2026 for methodology."
+Battery demand,Battery deployment is defined as the volume-weighted average battery size multiplied by vehicle sales.
+Electric LDVs per charging point,Number of battery electric (BEV) and plug‑in hybrid (PHEV) cars and vans per public charging point.
+Average capacity per EV,"Total installed public charging capacity divided by the stock of electric light‑duty vehicles (BEV and PHEV cars and vans). Total charging capacity is estimated by applying assumed average power ratings to each charging point type: 15 kW for slow chargers (≤22 kW), 50 kW for fast chargers (>22–150 kW), 150 kW for ultra‑fast chargers (≥150 kW), 350 kW for high‑power ultra‑fast chargers, and 1 MW for megawatt charging systems."
+Average capacity per EVSE,"Average installed power per charging point, based on assumed power ratings by charger type. See “Average capacity per EV” for power assumptions."
+EV charging points,Refers to the number of power sockets and reflects the number of EVs able to charge at the same time.
+Cars,"Passenger light-duty vehicles, including SUVs and light trucks."
+Vans,"Commercial vehicles used for goods or services, with a gross vehicle weight of up to 3.5 tonnes."
+Trucks,"Commercial vehicles used for freight, with a gross vehicle weight above 3.5 tonnes."
+Buses,"Large passenger vehicles with 10 or more seats, used for urban or intercity transport."
+2- and 3-wheelers,"Motorcycles, scooters and rickshaws. Two-wheelers have speeds ≥25 km/h (UNECE L1/L3), excluding e-bikes and low-speed scooters; three-wheelers follow UNECE L2/L4/L5 classes"
+EV,Battery electric and plug-in hybrid electric vehicles but does not include fuel cell electric vehicles
+BEV,"Vehicle powered exclusively by electricity stored in a battery, with no internal combustion engine."
+PHEV,Vehicle equipped with both an internal combustion engine and a battery that can be externally charged; fuel and electricity use are reported separately. Includes standard PHEVs and EREVs.
+EREV,A subset of plug-in hybrid electric vehicles that have both an internal combustion engine and a plug-in rechargeable battery.  EREVs refer to plug-in series hybrid powertrain configurations where the ICE only operates without direct mechanical connection to the wheels to recharge the battery through an electric generator. Other plug-in hybrid configurations (such as parallel and series-parallel configurations) fall under the “standard” PHEV category. EREVs generally feature larger battery and longer electric range than standard PHEVs
+Slow,Charging points with power ratings ≤22 kW.
+Fast,Charging points with power ratings >22 kW and ≤150 kW.
+Ultra-fast,Charging points with power ratings >150 kW.
+Vehicle prices,"Refers to the Manufacturer Suggested Retail Price (MSRP), also known as the sticker price, which includes VAT, purchase taxes and dealer mark-ups, but excludes purchase subsidies and registration taxes. It differs from the transaction price in that it does not account for any rebates and discounts applied at the dealership.
+Price of electric cars in China has been increased by 10% to adjust for the NEV registration tax exemption."
+price_mean_2025USD,Sales‑weighted average vehicle price in 2025 USD.
+price_p0_2025USD,Minimum observed vehicle price (0th percentile) in 2025 USD.
+price_p25_2025USD,25th percentile of vehicle prices in 2025 USD (lower quartile).
+price_p50_2025USD,Median vehicle price (50th percentile) in 2025 USD.
+price_p75_2025USD,75th percentile of vehicle prices in 2025 USD (upper quartile).
+price_p95_2025USD,95th percentile of vehicle prices in 2025 USD.
+price_p100_2025USD,Maximum observed vehicle price (100th percentile) in 2025 USD.
